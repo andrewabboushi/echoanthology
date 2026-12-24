@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Long Way Home · Chapter Five · The Winter Sound</title>
+<style>
+*{margin:0}html,body,canvas{width:100%;height:100%;overflow:hidden;display:block;background:#0c1432}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;background-image:var(--paper);opacity:.19;mix-blend-mode:soft-light}
+/*Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/@font-face{font-family:Book;font-style:normal;src:url(data:font/ttf;base64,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)}@font-face{font-family:Book;font-style:italic;src:url(data:font/ttf;base64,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AHIAAAADAAD/9gAA/5wAMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAf//AA8AAQAAAAwAAAAoAAAAAgAEAAEABQABAAYABwACAAgAFgABABcAGAACAAwABAAYACAAKAAwAAEABAAGAAcAFwAYAAEABAABAgAAAQAEAAEB0AABAAQAAQF7AAEABAABAY0AAQAAAAoAMAA+AARERkxUABpjeXJsABpncmVrABpsYXRuABoABAAAAAD//wABAAAAAWtlcm4ACAAAAAEAAAABAAQAAgAIAAEACAACANgABAAAAP4BMgAKAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP+u/7oAAAAAAAAAAAAA//oABgAAAAAAAAAAAAAAAAAA//oAAAAAAAAAAAAAAAAAAAAA/67/uv+u/64AAAAAAAAAAP/GAAD/z/+4/7T/wAAAAAAAAAAA/9EAAAAAAAAAAAAAAAD/6f/dAAD/0QAAAAD/6f/u/+4AAAAAAAAAAAAAAAAAAP/0AAD/9AAAAAAAAAAAABIAAAAA//oAAAAAAAAAAAAAAAAAAAABABEAAgAEAAUABgAHAAgACgALAAwADwAQABEAEgAUABUAFwAYAAEAAgAXAAYAAAAEAAUABAACAAAAAAADAAgAAgAAAAAAAgACAAEABwAAAAAACQAAAAgACQABAAMAFgAIAAYABwAGAAYAAgACAAQAAwAFAAAAAAABAAEABAABAAAAAQAJAAAAAwADAAAAAQAAAAoAjgDkAANERkxUABRjeXJsABRsYXRuABgALAAAACgABkFaRSAAMENSVCAAOktBWiAARE5MRCAATlRBVCAAWFRSSyAAYgAA//8AAQAAAAD//wACAAAAAQAA//8AAgAAAAIAAP//AAIAAAADAAD//wACAAAABAAA//8AAgAAAAUAAP//AAIAAAAGAAdsaWdhACxsb2NsADJsb2NsADhsb2NsAD5sb2NsAERsb2NsAEpsb2NsAFAAAAABAAYAAAABAAAAAAABAAEAAAABAAIAAAABAAUAAAABAAMAAAABAAQABwAQABAAEAAQABAAHgAyAAEAAAABAAgAAQAUAAEAAQAAAAEACAABAAYACQABAAEADQAEAAAAAQAIAAEALgACAAoAHAACAAYADAAGAAIABAAHAAIADAACAAYADAAXAAIACwAYAAIAFQABAAIABAALAAEAAQAIAAIAAAAUAAIAAAAkAAJ3Z2h0AQsAAGl0YWwBAwABAAQAFAADAAAAAgENAZAAAAK8AAAAAQABAAABAwABAAA=)}</style></head>
+<body><canvas aria-label="Waves of green light over a snowy fjord. A cabin glows among the spruce trees and its windows ripple in the water."></canvas><style>
+:root{color-scheme:dark;--warm:#fff0d9}
+body{color:#fdfbf6;font-family:Georgia,serif}
+body:after{z-index:0}
+#shade{position:fixed;inset:0;pointer-events:none;background:linear-gradient(0deg,#050a1cf2,rgba(4,11,34,.61) 21%,transparent 44%);transition:opacity 1s}
+button{padding:0;cursor:pointer;border:none;background:none;color:inherit;font:inherit;touch-action:manipulation}
+button:focus-visible,input:focus-visible{outline:2px solid var(--warm);outline-offset:4px}
+svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block}
+#cover{position:fixed;inset:0;display:grid;place-items:center;text-align:center;z-index:3;background:radial-gradient(ellipse at 50% 39%,#10142e9e,transparent 60%),linear-gradient(#07192b11,#09133039);transition:opacity .85s;cursor:pointer}
+#titleBlock{position:absolute;top:33%;left:50%;transform:translate(-50%,-50%);width:81%;text-shadow:0 3px 20px #111431,0 1px 2px #0a1030}
+#part{font:500 clamp(10px,1vw,14px) system-ui,sans-serif;color:var(--warm);letter-spacing:.32em;text-transform:uppercase;display:flex;justify-content:center;align-items:center;gap:17px}
+#part:before,#part:after{content:"";height:1px;width:38px;background:#e3eac685}
+h1{font:normal clamp(42px,6.25vw,115px)/1.12 'Book',Georgia,serif;margin:13px auto 3px;letter-spacing:-.035em}
+#sub{font:italic clamp(23px,2.7vw,46px)/1.22 'Book',Georgia,serif;color:var(--warm)}
+#begin{position:absolute;top:72%;display:flex;align-items:center;gap:13px;padding:13px 24px;border-radius:50px;border:1px solid #ffe7ba96;font:500 14px system-ui,sans-serif;letter-spacing:.04em;color:var(--warm);background:#0e1939c2;backdrop-filter:blur(8px);transition:background .2s}
+#begin:hover{background:#1a3548cb}
+#begin svg{width:16px;height:16px}
+body.started #cover{opacity:0;pointer-events:none}
+#words{position:fixed;z-index:1;bottom:16%;width:min(91vw,38em);left:50%;transform:translateX(-50%);text-align:center;font:normal clamp(24px,min(2.5vw,4.2vh),54px)/1.31 Georgia,serif;letter-spacing:.003em;text-wrap:balance;pointer-events:none;text-shadow:0 2px 5px #000,0 1px 13px #000816,0 0 30px #000;transition:bottom .32s}
+#words span{animation:appear .17s ease-out both}
+@keyframes appear{from{opacity:.2}to{opacity:1}}
+#dock{position:fixed;z-index:2;bottom:max(12px,env(safe-area-inset-bottom));left:5%;width:90%;display:flex;align-items:center;gap:10px;transition:opacity .42s;color:#f8f7ed;font:14px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+#dock button{display:grid;place-items:center;min-width:42px;height:44px}
+#dock button:hover{color:#bbf6d1}
+#dock button[aria-pressed=false]{opacity:.5}
+#dock button[aria-pressed=false]:after{content:'';background:currentColor;width:24px;height:1.4px;position:absolute;transform:rotate(-42deg);box-shadow:0 -1px 1px #111}
+#seek{width:100%;min-width:0;height:32px;appearance:none;background:transparent;cursor:pointer}
+#seek::-webkit-slider-runnable-track{height:3px;background:linear-gradient(to right,#f7dfaf var(--p,0%),#fff5e650 var(--p,0%));border-radius:3px}
+#seek::-webkit-slider-thumb{appearance:none;width:11px;height:11px;background:var(--warm);margin-top:-4px;border-radius:50%}
+#seek::-moz-range-track{height:3px;background:#fff5e655}
+#seek::-moz-range-progress{background:var(--warm)}
+#seek::-moz-range-thumb{background:var(--warm);border:0}
+#stamp{white-space:nowrap;font-size:12px;letter-spacing:.02em}
+#dock[hidden],#words[hidden]{display:none}
+.rest #dock{opacity:0;pointer-events:none}
+.rest #words{bottom:11%}
+#message{position:fixed;z-index:5;bottom:12%;left:0;right:0;text-align:center}
+body:not(.started) #shade{opacity:.57}
+@media(max-width:720px){
+ #titleBlock{top:34%;left:50%;width:92%}h1{font-size:clamp(41px,10.6vw,64px)}
+ #words{font-size:clamp(20px,5.6vw,30px);bottom:19%}
+ #dock{gap:0;justify-content:space-between;bottom:max(5px,env(safe-area-inset-bottom))}#seek{position:absolute;bottom:43px}#stamp{font-size:11px}
+ #part{font-size:10px}
+}
+@media(max-height:520px){#titleBlock{top:37%;left:50%}h1{font-size:12vh;margin:4px auto}#sub{font-size:7vh}#begin{padding:9px 15px;top:72%}#words{font-size:5.5vh;bottom:24%}#dock{bottom:0;gap:2px}#seek{position:static}#shade{background:linear-gradient(transparent 38%,#010817eb)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:420px){#dock button{min-width:10.4vw}#stamp{font-size:2.7vw}#dock{width:96%;left:2%}}
+@media(max-width:540px) and (max-height:520px){#seek{position:absolute;bottom:38px}#words{bottom:27%}}
+#words .ink{font-style:italic;color:#fff0d2}
+#words .line{display:block;margin:.19em auto;animation-duration:.55s}
+@media(max-height:540px){#words .line{font-size:4.6vh;margin:.08em auto}}
+#dusk{position:fixed;inset:0;pointer-events:none;background:linear-gradient(#ffafa529,#ffc5864a 48%,#d29da20c 75%);opacity:0}
+#words{line-height:1.35}#words span{display:inline-block}#titleBlock{left:50%}
+</style>
+<div id="dusk"></div><div id="shade"></div>
+<div id="cover"><div id="titleBlock"><div id="part">Chapter Five</div><h1>The Long Way Home</h1><div id="sub">The Winter Sound</div></div>
+<button id="begin"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5 3L21 12 5 21Z"/></svg><span>Play chapter</span></button></div>
+<div id="words" hidden></div>
+<div id="dock" hidden>
+<button id="play" aria-label="Pause"></button>
+<button id="rewind" title="Back 10 seconds" aria-label="Back 10 seconds"><svg viewBox="0 0 24 24"><path d="M4 8a9 9 0 1 1-1 7M4 3v5h5"/><text x="6.2" y="16.5" fill="currentColor" stroke="none" font-size="10">10</text></svg></button>
+<input id="seek" aria-label="Chapter position" type="range" min="0" step=".05" value="0">
+<span id="stamp"></span>
+<button id="rate" aria-label="Playback speed" title="Playback speed">1×</button>
+<button id="voice" title="Narration" aria-label="Narration" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0014 0v-2M12 19v3M9 22h6"/></svg></button>
+<button id="winter" aria-pressed="true" aria-label="Winter ambience" title="Winter ambience"><svg viewBox="0 0 24 24"><path d="M12 2v20M9 4l3 3 3-3M9 20l3-3 3 3M3.34 7l17.32 10M3.5 10.5l4.2-1.2L6.6 5M17.4 19l-1.1-4.3 4.2-1.2M3.34 17L20.66 7M3.5 13.5l4.2 1.2L6.6 19M17.4 5l-1.1 4.3 4.2 1.2"/></svg></button>
+<button id="cc" title="Captions" aria-label="Captions" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="3"/><path d="M10 10a3 3 0 1 0 0 4m9-4a3 3 0 1 0 0 4"/></svg></button>
+</div><div id="message" role="status"></div>
+<audio id="reader" preload="auto"></audio>
+<script>
+'use strict';
+const C=document.querySelector('canvas'),pen=C.getContext('2d',{alpha:false});
+const {PI,sin,cos,abs,exp,pow,min,max,floor,sqrt,hypot}=Math,T=PI*2,H=1000;
+let g=pen,seed=65733,W,D,L,sky,peaks,shore,ice,air,stars=[],lights=[],shimmers=[],rays=[],flakes=[],chimney;
+function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+const R=(a,b)=>a+rand()*(b-a),sat=x=>max(0,min(1,x)),mix=(a,b,f)=>a+(b-a)*f,smooth=x=>(x=sat(x),x*x*(3-2*x));
+const field=Float32Array.from({length:65536},rand);
+function N(x,y){
+ const i=floor(x),j=floor(y),p=i+j*256;x-=i;y-=j;x*=x*(3-2*x);y*=y*(3-2*y);
+ return mix(mix(field[p&65535],field[p+1&65535],x),mix(field[p+256&65535],field[p+257&65535],x),y)
+}
+function f(x,y,n=6){let v=0,k=.56;for(let i=0;i<n;i++){v+=k*(N(x,y)-.5);let u=1.76*x+.98*y;y=1.76*y-.98*x+5;x=u;k*=.52}return v}
+function sheet(w,h){let a=document.createElement('canvas');a.width=Math.ceil(w);a.height=Math.ceil(h);return a}
+function layer(fn,top=0,h=1000){
+ let a=sheet(W*D,h*D);g=a.getContext('2d');g.scale(D,D);g.translate(0,-top);fn();g=pen;a.top=top;a.h=h;return a
+}
+function show(a){g.drawImage(a,0,a.top,W,a.h)}
+function rect(x,y,w,h,col){g.fillStyle=col;g.fillRect(x,y,w,h)}
+function line(x,y,u,v,col,w=1){g.lineWidth=w;g.strokeStyle=col;g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.stroke()}
+function poly(p,col){g.beginPath();for(let a of p)g.lineTo(...a);g.closePath();g.fillStyle=col;g.fill()}
+function dot(x,y,r,col){g.fillStyle=col;g.beginPath();g.arc(x,y,r,0,T);g.fill()}
+function grad(y,h,...a){let v=g.createLinearGradient(0,y,0,h);for(let i=0;i<a.length;i+=2)v.addColorStop(a[i],a[i+1]);return v}
+function glow(x,y,w,h,col,a=1){
+ g.save();g.globalAlpha*=a;g.translate(x,y);g.scale(w,h);
+ let v=g.createRadialGradient(0,0,0,0,0,1);for(let [p,s] of [[0,'ff'],[.21,'95'],[.56,'2e'],[1,'00']])v.addColorStop(p,col+s);rect(-1,-1,2,2,v);g.restore()
+}
+const paper=sheet(256,256),pg=paper.getContext('2d'),pix=pg.createImageData(256,256);
+for(let i=0;i<65536;i++){pix.data.fill(rand()*256,i*4,i*4+3);pix.data[i*4+3]=255}
+pg.putImageData(pix,0,0);document.body.style.setProperty('--paper','url('+paper.toDataURL()+')');
+const pick=a=>a[floor(rand()*a.length)],sea=563;
+function heaven(){
+ rect(0,0,W,600,grad(0,552,0,'#030925',.38,'#092046',.63,'#16476a',.83,'#516793',.94,'#ad83ab',1,'#f5a4a1'));
+ glow(W*.57,501,W*.42,113,'#ff9a9c',.74);
+ glow(W*.36,323,W*.42,257,'#078e9d',.3);
+ for(let y=0;y<470;y+=2)for(let x=0;x<W;x+=2){
+ let v=f(x*.006,y*.008),m=exp(-(((x-.83*W+y*1.03)/176)**2));
+ g.globalAlpha=sat((v+.19)*m*.26+max(0,f(x*.003,y*.029))*.088);rect(x,y,2,2,'#82b2ec')
+ }
+ g.globalAlpha=1;
+ for(let j=0;j<W*2.9;j++){
+ let x=rand()*W,y=rand()*450,r=.19+rand()**10*1.01;
+ g.globalAlpha=R(.22,.89)*smooth((450-y)/170);
+ if(r>1.01){glow(x,y,r*6,r*6,'#98caff',.6);stars.push([x,y,r,rand()*T])}
+ dot(x,y,r,pick(['#ffead8','#c2dbff','#d6f2ff']))
+ }
+ g.globalAlpha=1
+}
+function ribbon(){
+ for(let k=0;k<2;k++){
+ let a=sheet(8,320),c=a.getContext('2d'),v=c.createLinearGradient(0,0,0,320);
+ let colors=k?['#613fc400','#7849b41b','#29baaf55','#42dda4bb','#77ffb1e8','#45e69344','#57e7bb00']:['#3021a400','#a64aff22','#3477d94b','#13a6c0ab','#3cd8d7bc','#1f80c335','#417acb00'];
+ [0,.26,.61,.82,.885,.92,1].forEach((u,i)=>v.addColorStop(u,colors[i]));
+ c.fillStyle=v;c.fillRect(0,0,8,320);rays[k]=a
+ }
+}
+function aurora(t){
+ g.save();g.globalCompositeOperation='lighter';
+ for(let k=0;k<2;k++){
+ let count=floor(W*1.32);
+ for(let i=-80;i<count+80;i++){
+ let u=i/count,s=u+.015*sin(u*13+t*.114)+k*.4;
+ let bend=sin(6.8*s+t*.057)+.31*sin(12.8*s-t*.082)+.12*sin(24*s+t*.14);
+ let x=u*W+min(1,W/1570)*(39*sin(14*s+.17*t)+17*sin(27*s-.097*t)+4*sin(s*58+t*.135));
+ let y=(k?240:326)+bend*(k?86:45)+18*sin(15*s+t*.11)+9*sin(s*32+t*.08);
+ let h=(k?284:179)*(1+.26*cos(s*12+t*.091))*(.63+.63*N(s*23,t*.098));
+ let strength=(.52+.48*sin(9*s+.09*t+2))*.68+.24;
+ g.globalAlpha=auroraLevel()*(k?.286:.21)*strength*(.24+.72*N(s*227,t*.17)+.42*N(s*52+t*.15,k+75));
+ g.setTransform(D,0,(.51-u)*.24*min(1,W/1350)*D,D,x*D,y*D);
+ g.drawImage(rays[k],-1.35,-h*.88,2.7,h)
+ }
+ }
+ g.restore()
+}
+function fjord(){
+ const w=Math.ceil(W*D),h=Math.ceil(337*D),a=sheet(w,h),b=a.getContext('2d'),p=b.createImageData(w,h);
+ for(let k=0;k<3;k++){
+ let prev=new Float32Array(w),row=new Float32Array(w);
+ for(let z=0;z<196;z+=1.6){
+ for(let j=0;j<w;j++){
+ let x=j/D,u=x/W,m=abs(u-.56);
+ let shape=exp(-(((u-.13)/.124)**2))*86+exp(-(((u-.796)/.088)**2))*103+exp(-(((u-.92)/.057)**2))*49;
+ let h0=[479,512,552][k]-min(1,m*2.3)*60-shape*[1,.73,.31][k];
+ let v=x*(.005+.001*k)+13,d=z*.005+27*k,rock=0,amp=1;
+ for(let i=0;i<7;i++){
+ rock+=abs(N(v,d+41)-.5)*amp;
+ let t=v*1.87+d*.79;d=d*1.87-v*.79+4;v=t;amp*=.52
+ }
+ row[j]=h0+z*.82+(rock-.38)*(k===0?144:126)*(.48+min(1,m*4)*.52)
+ }
+ for(let j=0;j<w;j++){
+ let x=j/D,u=x/W,y=row[j],m=abs(u-.56),tint=exp(-((m*4.56)**2)),slope=(row[min(w-1,j+2)]-row[max(0,j-2)])*D/4;
+ let face=sat(.34+(u<.56?1:-1)*slope*.44);
+ let snow=sat((472-y+41*f(x*.037,z*.024,4))*.027)*[1,.56,.17][k];
+ let sun=face*snow,lit=face*(k===0?1:.39),mist=sat((y-405)/134);
+ let r=27-11*k+68*tint+31*mist+13*lit+83*sun;
+ let v=48-14*k+48*tint+28*mist+14*lit+107*sun;
+ let l=91-21*k+43*tint+35*mist+18*lit+103*sun;
+ let top=max(0,floor((y-237)*D)),bot=min(h,Math.ceil((y+4-237)*D));
+ if(z>0)top=min(top,max(0,floor((prev[j]-237)*D)));
+ for(let i=top;i<bot;i++){let o=(i*w+j)*4;p.data[o]=r;p.data[o+1]=v;p.data[o+2]=l;p.data[o+3]=255}
+ }
+ prev.set(row)
+ }
+ }
+ b.putImageData(p,0,0);g.drawImage(a,0,237,W,337);
+ for(let i=0;i<37;i++)glow(rand()*W,R(465,551),R(72,276),R(6,22),'#8eafd9',.135);
+ for(let x=0;x<W;x+=1.5){
+ let y=540+f(x*.008,11)*39-62*abs(x/W-.57);
+ rect(x,y,1.62,565-y,'#152b50');spruce(x,y+3,R(5,17),0)
+ }
+ glow(W*.58,523,W*.33,65,'#d792ba',.58);
+ for(let i=0;i<36*L;i++){
+ let x=R(.47,.96)*W;glow(x,550,7*L,4*L,'#ff9052',.37);dot(x,550,R(.41,1.07),'#ffdc95')
+ }
+}
+function spruce(x,y,h,detail){
+ let lean=R(-.043,.043)*h,col=detail?'#07182e':'#0b1e3a';
+ poly([[x-.015*h,y],[x+lean,y-h],[x+.013*h,y]],col);
+ let n=detail?33:11;
+ for(let j=1;j<=n;j++){
+ let z=j/n*.921,b=x+lean*(1-z),v=y-h+z*h;
+ for(let side of [-1,1]){
+ let l=(.013+.149*z)*R(.46,1.18)*h*side,d=R(.018,.084)*h;
+ if(!detail){poly([[b,v-.052*h],[b+l,v+d],[b,v+d*.7]],col);continue}
+ let p=[[b,v-h*.025]];
+ for(let k=0;k<=8;k++){let u=k/8;p.push([b+l*u,v+d*u+R(-.019,0)*h])}
+ for(let k=8;k>=0;k--){let u=k/8;p.push([b+l*u,v+d*u+R(.015,.06)*h*(1-.56*u)])}
+ poly(p,col);
+ if(rand()<.77){
+ let a=side===1?'#75a9d0':'#42628d';
+ g.globalAlpha=R(.36,.95);
+ for(let k=0;k<7;k++){
+ let u=k/7;line(b+l*u,v+d*u,b+l*(u+.17),v+d*(u+.17)+R(-.012,.006)*h,a,h*R(.009,.024))
+ }
+ g.globalAlpha=1
+ }
+ }
+ }
+}
+function lamp(x,y,k){
+ glow(x,y,20*k,15*k,'#ff6621',.62);glow(x,y,7*k,7*k,'#ffad32',.87);
+ rect(x-1.72*k,y-2.4*k,3.45*k,4.8*k,'#fff4ae');line(x,y-2.5*k,x,y+2.5*k,'#a55428',.59*k);
+ lights.push([x,y,k])
+}
+function cabin(x,y,k){
+ g.save();g.translate(x,y);g.scale(k,k);
+ rect(-24,-17,48,17,'#45212a');
+ for(let i=0;i<8;i++)line(-23,-i*2,22,-i*2,'#1c1723',.68);
+ poly([[8,0],[8,-17],[16,-29],[25,-17],[25,0]],'#201b2a');
+ rect(-15,-34,4,14,'#231a27');
+ poly([[-28,-15],[-20,-30],[16,-30],[7,-15]],'#90bbdb');
+ poly([[7,-15],[16,-30],[27,-16],[24,-16],[16,-26],[10,-15]],'#cfe6f3');
+ line(-28,-15,8,-15,'#ecf4fe',1.38);line(-22,0,24,0,'#95c2e4',1.7);g.restore();
+ for(let d of [-17,-6,3,16])lamp(x+d*k,y-(d===16?14:8)*k,k);
+ glow(x,y+4,42*k,8*k,'#ffb959',.57)
+}
+function isle(side,base,length,height,count,home){
+ const start=side===1?W:0,dir=-side;
+ function bank(u){return base-2-height*(1-smooth(u*.91))*(.72+.48*f(u*6,72))+2*sin(22*u)}
+ const shape=[[start,base]];
+ for(let j=0;j<=300;j++)shape.push([start+dir*length*j/300,bank(j/300)]);
+ shape.push([start+dir*length,base]);poly(shape,'#0b172a');
+ for(let i=0;i<count;i++){
+ let u=rand()*.97,x=start+dir*length*u,h=R(.22,1.18)*height*(1-u*.6);
+ spruce(x,bank(u)+4,h,0)
+ }
+ for(let i=0;i<(home?32:8);i++){
+ let u=rand()*.94;let h=R(38,158)*L*(home?1:.64)*(1-u*.46);
+ if(home&&u>.47&&u<.78)h*=.41;
+ spruce(start+dir*length*u,bank(u)+9,h,1)
+ }
+ let edge=[[start,base]];
+ for(let i=0;i<=length;i++){
+ let u=i/length;edge.push([start+dir*i,base-3-(.9-u*.84)*(height*.64+f(i*.026,39)*20)])
+ }
+ edge.push([start+dir*length,base]);poly(edge,grad(base-height*.71,base,0,'#2f5178',.67,'#82a6cd',1,'#415a85'));
+ for(let j=0;j<length*1.7;j++){
+ let u=rand(),x=start+dir*u*length,y=base-2-(1-u)*R(0,height*.42);
+ line(x,y,x+dir*rand()*9,y+R(-1,1),pick(['#c0dcff60','#07173658','#5a78a17a']),R(.36,1.88))
+ }
+ if(home){
+ let x=start+dir*length*.677,y=base-12;
+ cabin(x,y,L*1.23);chimney=[x-16*L,y-38*L];
+ spruce(x-48*L,y+4,97*L,1);spruce(x+62*L,y+8,62*L,1)
+ }else for(let i=0;i<5;i++){
+ let u=.084+i*.149+R(-.038,.038);cabin(W-u*length,base-6-R(0,8),R(.24,.42)*L)
+ }
+ line(start,base,start+dir*length,base,'#0a152e',3.5);
+ for(let i=0;i<length*.21;i++){
+ let x=start+dir*rand()*length;line(x,base-1,x+dir*R(2,12),base+R(-.8,1),'#b1dafa',.92)
+ }
+}
+let left,right;
+function resize(){
+ W=H*innerWidth/innerHeight;D=min(2,2230/W,devicePixelRatio*innerHeight/H);L=min(1,.34+W/1650);
+ C.width=Math.ceil(W*D);C.height=Math.ceil(H*D);pen.setTransform(D,0,0,D,0,0);
+ seed=719;stars=[];lights=[];shimmers=[];flakes=[];
+ sky=layer(heaven,0,sea);peaks=layer(fjord,227,336);
+ left=layer(()=>isle(-1,640,W*.43,79,151,true),305,339);
+ right=layer(()=>isle(1,587,W*.323,46,104,false),356,235);
+ ice=layer(shelf);
+ air=sheet(W*D,sea*D);ribbon();
+ for(let i=0;i<1850;i++){
+ let x=rand()*W,y=R(567,996);shimmers.push([x,y,R(1,29),rand()*T])
+ }
+ for(let i=0;i<W*.047;i++)flakes.push([rand(),rand(),rand(),rand()*T])
+}
+function shelf(){
+ for(let s of [-1,1]){
+ let start=s<0?0:W;
+ let p=[[start,1000]];
+ for(let i=0;i<W*.56;i+=1){
+ let u=i/W,y=(s<0?871:775)+u*(s<0?363:601)+f(i*.008,33+s)*90;
+ p.push([start-s*i,y])
+ }
+ p.push([start-s*W*.56,1000]);poly(p,'#0c1b36');g.save();g.clip();
+ rect(0,700,W,300,grad(764,1000,0,'#a5cfe9',.34,'#6186ac',.72,'#314873',1,'#091a37'));
+ for(let i=0;i<530;i++){
+ let x=start-s*W*rand()*.5,y=R(780,1000);
+ glow(x,y,R(9,129),R(1,13),rand()<.53?'#779ed0':'#141a39',.17)
+ }
+ for(let i=0;i<6500;i++){
+ let u=rand()*.55,x=start-s*u*W,y=R(744,1000);
+ line(x,y,x+R(1,5),y+R(-.8,.8),rand()<.55?'#030f273a':'#c4e4fe33',R(.4,1.6))
+ }
+ g.restore();
+ for(let j=0;j<36;j++){
+ let u=R(.02,.35),x=start-s*u*W,y=(s<0?866:772)+u*(s<0?360:570)+R(-92,-25),r=R(2,34)*L;
+ poly([[x-r,y],[x-r*.77,y-r*.094],[x+r*.3,y-r*.13],[x+r,y],[x+r*.7,y+2]],'#6796bc98')
+ }
+ for(let i=0;i<450;i++){
+ let u=rand()*.31,x=start-s*W*u,y=R(902,1040)+u*271,h=R(11,165)*(1-u*2)*L;
+ let a=R(-.65,.65)*h;
+ poly([[x,y],[x+2.6,y],[x+a*.4,y-h*.72],[x+a,y-h],[x+a*.36,y-h*.73]],'#07122a')
+ }
+ }
+ for(let i=0;i<W*.42;i++){
+ let u=rand()*.27,side=rand()<.5?-1:1,x=(side===1?1-u:u)*W,y=R(916,1035)+u*188;
+ let h=R(11,76),dx=R(-38,38);
+ line(x,y,x+dx,y-h,'#0b162b',1.16);
+ for(let j=0;j<6;j++){
+ let v=j/7;
+ line(x+dx*v,y-h*v,x+dx*(v+.17)+R(-7,7),y-h*(v+.28),'#18253a',1)
+ }
+ if(rand()<.36)dot(x+dx,y-h,R(.52,1.32),'#b4d0e2')
+ }
+ let v=g.createRadialGradient(.5*W,540,214,.5*W,540,hypot(.51*W,520));v.addColorStop(0,'#02042100');v.addColorStop(1,'#01051ad4');rect(0,0,W,1000,v)
+}
+function current(t){
+ for(let i=0;i<H-sea;i++){
+ let z=i/(H-sea),y=i+sea;
+ let a=(N(i*.33,t*.74)-.5),b=N(i*.073,t*.31)-.5;
+ let shift=(a*41+b*36)*(.11+z),wave=(a*17+b*9)*(.16+z);
+ g.drawImage(air,0,max(0,min(air.height-2,(sea-i+wave)*D)),air.width,1.36*D,shift-22,y,W+44,1.22)
+ }
+ rect(0,sea,W,H-sea,grad(sea,1000,0,'#071c3657',.5,'#01113750',1,'#02072796'));
+ for(let [a,y] of [[right,587],[left,640]]){
+ for(let j=0;j<min(999-y,a.h-7);j++){
+ let q=N(j*.198,t*.72)-.5,m=N(j*.071,t*.53)-.5;
+ g.globalAlpha=.77*smooth(1-j/(a.h*.91));
+ g.drawImage(a,0,min(a.height-2,(y-a.top-j+q*min(13,j*.2))*D),a.width,1.31*D,q*(3+j*.265)+m*4,y+j,W,1.22)
+ }
+ g.globalAlpha=1;show(a)
+ }
+ for(let [x,y,r] of lights){
+ let start=y<590?588:641;
+ glow(x,start+17,15*r,112*r,'#ff9827',.22);
+ for(let i=1;i<135*r;i+=1.69){
+ let w=N(i*.44,t*.86+x)-.5;
+ g.globalAlpha=(1-i/(135*r))**1.52*sat(.47+w*1.41);
+ rect(x+w*(2+i*.21)-i*.046,start+i,1.65*r+i*.09,.8,'#ffc26e')
+ }
+ }
+ g.globalAlpha=1;
+ for(let [x,y,r,p] of shimmers){
+ if(y<642&&x<W*.43||y<592&&x>W*.665)continue;
+ g.globalAlpha=.045+.043*sin(t+p);
+ rect(x+sin(t*.48+p)*5,y,r,.88,'#a0dffc')
+ }
+ g.globalAlpha=1
+}
+let last=-100,t=0;
+// Local synthesis, independent of the drawing's seeded random sequence.
+function winterSound(ac){
+ const sr=ac.sampleRate,r=(a,b)=>a+(b-a)*Math.random(),white=()=>r(-1,1);
+ function gain(v,out){const n=ac.createGain();n.gain.value=v;n.connect(out);return n}
+ function color(type,hz,q,out){const n=ac.createBiquadFilter();n.type=type;n.frequency.value=hz;n.Q.value=q;n.connect(out);return n}
+ function pan(pos,out){if(!ac.createStereoPanner)return out;const p=ac.createStereoPanner();p.pan.value=pos;p.connect(out);return p}
+ function make(len,fn){let b=ac.createBuffer(1,Math.ceil(len*sr),sr);fn(b.getChannelData(0));return b}
+ function play(b,out,when,rate=1,loop=false){
+  let s=ac.createBufferSource();s.buffer=b;s.playbackRate.value=rate;s.loop=loop;s.connect(out);
+  s.start(when,loop?r(0,b.duration):0)
+ }
+ const master=gain(0,ac.destination),air=color('highpass',65,.47,master);
+ const noise=make(11.73,a=>{for(let i=0;i<a.length;i++)a[i]=white()});
+ const shore=[];
+ for(let side of [-1,1]){
+  const distance=pan(side*.59,air),trees=pan(side*.78,air);
+  const wind=gain(.09,distance),needles=gain(.018,trees),water=gain(.022,distance);
+  const canopy=color('lowpass',1240,.45,needles);
+  play(noise,color('lowpass',315,.56,wind),ac.currentTime,r(.71,.87),true);
+  play(noise,color('highpass',460,.48,canopy),ac.currentTime,r(.9,1.12),true);
+  play(noise,color('bandpass',514,.71,color('lowpass',930,.51,water)),ac.currentTime,r(.77,1.18),true);
+  shore.push({side,wind,needles,water,canopy})
+ }
+ // Small pockets of water at the edge of the ice.
+ function lap(now){
+  let len=r(2.1,3.7),depth=r(.65,1.1);
+  let b=make(len,a=>{
+   for(let k=0;k<150;k++){
+    let u=Math.random(),start=floor(u*sr*(len-.21)),f=depth*r(185,930),life=r(.009,.046);
+    let amp=sin(PI*u)**2*r(.0008,.0075),phase=0,v=0;
+    for(let j=0;j<life*sr*4;j++){
+     let s=j/sr;v+=.29*(white()-v);
+     phase+=T*f*(1+.17*(1-exp(-s/.024)))/sr;
+     a[start+j]+=amp*(.76*sin(phase)+v)*min(1,s/.006)*exp(-s/life)
+    }
+   }
+  });
+  play(b,pan(r(-.64,.64),air),now)
+ }
+ // A sheet of ice flexing far across the inlet. Each small slip
+ // excites the same resonances, with just a trace of reflected sound.
+ function flex(now){
+  const base=r(134,205),pos=r(-.65,.65),span=r(.75,1.48);
+  const b=make(span+2.5,a=>{
+   for(let start=0;start<span;start+=r(.035,.165)){
+    const strength=.0028*sin(PI*start/span)**2*r(.5,1);
+    for(let [ratio,level,life] of [[1,1,.38],[1.63,.53,.29],[2.86,.27,.17],[4.1,.12,.1]]){
+     let phase=0,f=base*ratio*(1-.075*start/span),i=floor(start*sr);
+     for(let j=0;j<life*sr*6;j++){
+      let s=j/sr;
+      phase+=T*f*(1+.09*exp(-s/.067))/sr;
+      a[i+j]+=strength*level*(sin(phase)+.1*white())*(1-exp(-s/.046))*exp(-s/life)
+     }
+    }
+   }
+  });
+  play(b,pan(pos,air),now);play(b,gain(.2,pan(-pos,air)),now+.38,.987)
+ }
+ let last=-1,nextLap=ac.currentTime+4,nextIce=ac.currentTime+r(15,24);
+ function tick(t,now=ac.currentTime){
+  if(now-last<.07)return;last=now;
+  for(let {side,wind,needles,water,canopy} of shore){
+   let gust=.5+.29*sin(t*.179+side*.48)+.17*cos(t*.356+side);
+   let flow=.5+.28*sin(t*.44+side*.52)+.16*cos(t*.72-side*.3);
+   wind.gain.setTargetAtTime(.068+.031*gust,now,.89);
+   needles.gain.setTargetAtTime(.009+.021*gust,now,.57);
+   canopy.frequency.setTargetAtTime(910+720*gust,now,.62);
+   water.gain.setTargetAtTime(.014+.023*flow,now,.52)
+  }
+  if(now>=nextLap){lap(now+.063);nextLap=now+r(7,17)}
+  if(now>=nextIce){flex(now+.1);nextIce=now+r(48,115)}
+ }
+ function fade(on){master.gain.setTargetAtTime(on?.31:0,ac.currentTime,on?1.54:.06)}
+ function signal(kind){
+ const snow=kind==='snow',len=snow?1.45:3.4;
+ const b=make(len,a=>{
+  let v=0,low=0;
+  for(let i=0;i<a.length;i++){
+   let z=i/sr,f=1-z/len;
+   v+=(white()-v)*(snow?.093:.21);low+=.022*(v-low);
+   let env=(1-exp(-z*(snow?42:13)))*exp(-z*(snow?4.9:1.35))*f;
+   a[i]=(snow?.59:.28)*(v+low*2.2)*env
+  }
+ });
+ play(b,pan(kind==='second'?.27:-.17,air),ac.currentTime,kind==='second'?1.12:1)
+}
+return {tick,fade,signal}
+
+}
+
+const story={"cues": [[1.064, 3.119, "The Long Way Home.", "N", 0], [3.119, 6.359, "Chapter Five. The Winter Sound.", "N", 1], [7.035, 9.655, "The whale waited until they were quite safely on the landing", "N", 2], [9.655, 12.364, "before he closed the little green door.", "N", 2], [12.364, 14.794, "Echo heard the click of the latch.", "N", 3], [14.794, 19.615, "Then, very slowly, the enormous gray head disappeared beneath the water.", "N", 4], [19.615, 22.615, "A little distance away, the whale surfaced once more.", "N", 5], [22.615, 25.495, "A great cloud of silver breath rose into the night air,", "N", 5], [25.495, 28.795, "hung there for a moment and came apart among the falling snow.", "N", 5], [28.795, 30.505, "June lifted her hand.", "N", 6], [30.505, 31.989, "“Goodbye, old fellow.”", "J", 7], [31.989, 34.469, "The whale turned toward the open water.", "N", 8], [34.469, 37.919, "They watched the long, graceful progression of his back.", "N", 9], [37.919, 42.379, "The enormous tail rose, carrying a little waterfall along each of its edges.", "N", 9], [42.379, 44.479, "Then he was gone.", "N", 10], [44.93, 46.83, "For several minutes, the water continued to", "N", 11], [46.83, 49.791, "arrive at the landing in small, polite waves.", "N", 11], [49.791, 52.092, "“Do you suppose he'll find his friend?”", "E", 12], [52.092, 53.324, "Echo asked.", "N", 13], [53.324, 54.739, "“I expect he will.”", "J", 14], [54.739, 56.229, "“Will we see him again?”", "E", 15], [56.229, 58.311, "June looked out across the water.", "N", 16], [58.311, 59.833, "“I'd like to think so.”", "J", 17], [59.833, 62.313, "Echo put his hands into his pockets.", "N", 18], [62.313, 65.213, "He'd known the whale for less than an afternoon.", "N", 19], [65.213, 69.013, "He was rather surprised by how much he missed him already.", "N", 20], [69.952, 73.632, "It was the quietest place Echo had ever been.", "N", 22], [74.021, 78.901, "Great white mountains rose on either side of a long, narrow stretch of water.", "N", 23], [78.901, 82.221, "Their reflections met them so perfectly at the shore that, in places,", "N", 23], [82.221, 85.955, "it was difficult to establish which way up the mountains were supposed to go.", "N", 23], [85.955, 89.115, "A little village occupied the far side of the sound.", "N", 24], [89.115, 93.665, "There were perhaps a dozen houses, their windows glowing amber against the snow.", "N", 25], [93.665, 97.265, "A few thin columns of smoke rose straight up from their chimneys.", "N", 25], [97.265, 100.365, "And overhead, the whole sky was moving.", "N", 26], [100.365, 102.125, "Echo tipped his head back.", "N", 27], [102.125, 105.025, "An immense curtain of green light extended from one end of the", "N", 28], [105.025, 109.275, "night to the other. It folded in upon itself, gathered into long,", "N", 28], [109.275, 112.747, "delicate pleats and drifted silently across the stars.", "N", 28], [112.747, 116.349, "Occasionally, a little violet appeared along its lower edge.", "N", 29], [116.349, 118.394, "“Are those the northern lights?”", "E", 30], [118.394, 119.394, "“Yes.”", "J", 31], [119.394, 122.916, "He watched a particularly bright ribbon travel over the mountains.", "N", 32], [122.916, 124.792, "“I thought they'd make a noise.”", "E", 33], [124.792, 126.758, "“So did I, the first time.”", "J", 34], [126.758, 128.558, "“What sort of noise?”", "E", 35], [128.558, 130.239, "June considered this.", "N", 36], [130.239, 134.391, "“Something like a great many people turning the pages of a newspaper at once.”", "J", 37], [134.391, 136.071, "Echo smiled.", "N", 38], [136.071, 138.091, "He'd been thinking of the sound his father made", "N", 39], [138.091, 140.311, "when he shook out a clean bedsheet.", "N", 39], [140.311, 143.111, "A snowflake landed on the tip of his nose.", "N", 40], [143.111, 145.403, "He went cross-eyed trying to look at it.", "N", 41], [145.403, 146.388, "“June?”", "E", 42], [146.388, 147.405, "“Yes?”", "J", 43], [147.405, 150.625, "“I'm absolutely freezing.”", "E", 44], [151.587, 156.587, "Fortunately, June had packed for a considerable variety of circumstances.", "N", 46], [156.587, 160.447, "From the red suitcase she produced a woolen hat, two pairs of gloves,", "N", 47], [160.447, 164.317, "a long green scarf and a particularly substantial pair of socks.", "N", 47], [164.317, 166.004, "“Did you bring a coat for me?”", "E", 48], [166.004, 170.274, "“No, darling. I hadn't expected to be collecting an eleven-year-old boy.”", "J", 49], [170.274, 171.988, "She took off her raincoat.", "N", 50], [171.988, 172.725, "“Here.”", "J", 51], [172.725, 174.134, "“What about you?”", "E", 52], [174.134, 176.574, "“I'm wearing practically everything I own.”", "J", 53], [176.574, 181.054, "Beneath the raincoat, June had on a thick cardigan, a brown woolen dress and,", "N", 54], [181.054, 185.304, "she assured him, a very satisfactory arrangement of undergarments.", "N", 54], [185.304, 187.164, "Echo put on the coat.", "N", 55], [187.164, 189.444, "It came down almost to his ankles.", "N", 56], [189.444, 192.974, "June rolled up the sleeves and stepped back to inspect him.", "N", 57], [192.974, 194.731, "Her expression changed.", "N", 58], [194.731, 195.643, "“What?”", "E", 59], [195.643, 196.448, "“Nothing.”", "J", 60], [196.448, 198.285, "“Do I look ridiculous?”", "E", 61], [198.285, 199.169, "“A little.”", "J", 62], [199.169, 200.759, "She straightened his collar.", "N", 63], [200.759, 202.859, "“You look like Mum.”", "J", 64], [203.202, 205.156, "Echo glanced down at himself.", "N", 65], [205.156, 206.471, "“Was this hers?”", "E", 66], [206.471, 207.481, "“Yes.”", "J", 67], [207.481, 210.101, "He lifted one of the sleeves to his nose.", "N", 68], [210.101, 211.781, "There was a faint smell of peppermint", "N", 69], [211.781, 214.711, "and something else that he couldn't quite identify.", "N", 69], [214.711, 215.985, "He knew it, though.", "N", 70], [215.985, 218.925, "His mother had a drawer in her bedroom where she kept her handkerchiefs", "N", 71], [218.925, 221.545, "and a small collection of things that were apparently too important", "N", 71], [221.545, 225.535, "to throw away but insufficiently important to be given a proper home.", "N", 71], [225.535, 227.935, "The drawer smelled exactly like this.", "N", 72], [227.935, 230.355, "He put his hands into the pockets.", "N", 73], [230.355, 232.865, "In the right one, he found a button.", "N", 74], [232.865, 235.465, "In the left, a little white stone.", "N", 75], [235.465, 236.925, "He showed it to June.", "N", 76], [236.925, 239.923, "“She was always picking those up,” she said.", "J", 77], [239.923, 242.763, "Echo turned the stone over in his palm.", "N", 79], [242.763, 244.983, "It was perfectly smooth, with a thin gray", "N", 80], [244.983, 247.343, "line running all the way around its middle.", "N", 80], [247.343, 249.283, "He put it back.", "N", 81], [250.325, 254.286, "A narrow path followed the shoreline toward a little stand of pine trees.", "N", 83], [254.286, 257.226, "The snow was deep enough to make walking rather hard work for June,", "N", 84], [257.226, 260.826, "so Echo went ahead, lifting his knees as high as he could", "N", 84], [260.826, 265.506, "and making an unnecessarily elaborate series of footprints for her to follow.", "N", 84], [265.506, 267.546, "After a while, he looked back.", "N", 85], [267.546, 270.08, "She was stepping very carefully into each one.", "N", 86], [270.08, 273.197, "“Could you make your legs a little shorter?” she called.", "J", 87], [273.197, 274.073, "“Sorry.”", "E", 89], [274.073, 275.808, "He adjusted his stride.", "N", 90], [275.808, 279.188, "Every few minutes, he stopped and waited for her to catch up.", "N", 91], [279.188, 281.908, "She would arrive with a little cloud of breath,", "N", 91], [281.908, 285.908, "ask to be reminded why they'd come to such a thoroughly inhospitable place", "N", 91], [285.908, 288.75, "and then spend several minutes admiring the view.", "N", 91], [288.75, 291.47, "On the fourth occasion, he took the suitcase.", "N", 92], [291.47, 294.15, "On the fifth, he offered her his arm.", "N", 93], [294.15, 296.12, "She took it without comment.", "N", 94], [296.12, 299.62, "They were nearly at the trees when he noticed another set of footprints.", "N", 95], [299.62, 301.24, "They came down through the woods,", "N", 96], [301.24, 303.986, "crossed the path and continued toward the water.", "N", 96], [303.986, 305.39, "“Someone's been here.”", "E", 97], [305.39, 307.03, "June looked down.", "N", 98], [307.03, 309.31, "The footprints were enormous.", "N", 99], [309.31, 311.75, "Echo put his foot inside one.", "N", 100], [311.75, 313.991, "There was room for several more toes.", "N", 101], [313.991, 315.319, "“A man's boots,”", "J", 102], [315.319, 316.649, "June said.", "N", 103], [316.649, 317.969, "They followed them.", "N", 104], [317.969, 321.339, "The prints led to a wooden bench overlooking the sound.", "N", 105], [321.339, 324.339, "There they became rather confused, as though their owner had spent", "N", 105], [324.339, 328.159, "some time walking about, trying to make up his mind about something.", "N", 105], [328.159, 331.799, "Then they went back up the path and disappeared into the trees.", "N", 106], [331.799, 335.699, "On one end of the bench, someone had drawn a little picture in the snow.", "N", 107], [335.699, 337.329, "A sailing boat.", "N", 108], [337.329, 340.709, "There was a man on board, leaning over the side with a fishing rod.", "N", 109], [340.709, 344.389, "He was wearing a hat that was much too large for him.", "N", 110], [345.371, 347.361, "June sat down.", "N", 112], [347.361, 349.121, "Echo remained standing.", "N", 113], [349.121, 351.021, "He knew that little boat.", "N", 114], [351.021, 353.941, "He'd seen it through the bedroom window of a girl with chickenpox,", "N", 115], [353.941, 356.221, "on a piece of paper beneath an oak tree.", "N", 115], [356.221, 357.783, "He looked toward the woods.", "N", 116], [357.783, 358.923, "“Is it him?”", "E", 117], [358.923, 361.899, "June ran a gloved finger along the edge of the drawing.", "N", 118], [361.899, 362.954, "“I think so.”", "J", 119], [362.954, 364.8, "“How long ago was he here?”", "E", 120], [364.8, 365.916, "“I don't know.”", "J", 121], [365.916, 369.657, "“It can't have been very long. The snow would have covered it.”", "E", 122], [369.657, 370.568, "“No.”", "J", 123], [370.568, 372.312, "“Perhaps he's still here.”", "E", 124], [372.312, 374.168, "He turned toward the trees.", "N", 125], [374.168, 375.913, "“Echo!”", "E", 126], [376.402, 379.242, "His voice traveled out across the water.", "N", 127], [379.242, 381.682, "A moment later, from somewhere in the mountains,", "N", 128], [381.682, 384.079, "a considerably smaller boy called back.", "N", 128], [384.079, 385.854, "Echo.", "E", 129], [386.443, 387.683, "He waited.", "N", 130], [387.683, 389.568, "Another, farther away.", "N", 131], [389.568, 391.328, "Echo.", "E", 132], [392.099, 393.611, "June was smiling.", "N", 133], [393.611, 394.516, "“What?”", "E", 134], [394.516, 398.816, "“I've been waiting eighty-three years for an opportunity to hear you do that.”", "J", 135], [398.816, 399.776, "He laughed.", "N", 136], [399.776, 401.836, "He called again.", "N", 137], [406.065, 409.365, "This time, the mountains managed to produce four of him.", "N", 138], [409.365, 411.465, "He was about to attempt a fifth when he noticed", "N", 139], [411.465, 413.657, "that June was looking at the footprints.", "N", 139], [413.657, 415.002, "“Shall we follow them?”", "E", 140], [415.002, 416.402, "“Let's sit for a minute.”", "J", 141], [416.402, 418.522, "He sat down beside her.", "N", 142], [418.522, 422.462, "She reached into the suitcase and produced the packet of ginger biscuits.", "N", 143], [422.462, 423.842, "There were two left.", "N", 144], [423.842, 426.322, "She gave him the larger one.", "N", 145], [427.261, 429.427, "“Did we ever come here together?”", "E", 147], [429.427, 431.107, "Echo asked.", "N", 148], [431.107, 432.661, "June shook her head.", "N", 149], [432.661, 434.342, "“Did you come with Thomas?”", "E", 150], [434.342, 435.153, "“No.”", "J", 151], [435.153, 438.159, "“Then how did you know about the northern lights?”", "E", 152], [438.159, 439.729, "“I came by myself.”", "J", 153], [439.729, 440.901, "He looked at her.", "N", 154], [440.901, 441.708, "“When?”", "E", 155], [441.708, 443.073, "“Seven years ago.”", "J", 156], [443.073, 445.004, "“You came all this way on your own?”", "E", 157], [445.004, 445.865, "“I did.”", "J", 158], [445.865, 447.382, "“Weren't you frightened?”", "E", 159], [447.382, 450.782, "“I was exceedingly frightened at the railway station.", "J", 160], [450.782, 452.632, "I'd got on the wrong train.”", "J", 160], [452.632, 453.757, "He smiled.", "N", 161], [453.757, 455.178, "“Why did you come?”", "E", 162], [455.178, 457.471, "June broke off a corner of her biscuit.", "N", 163], [457.471, 461.111, "“Do you remember that enormous book of photographs Dad had?", "J", 164], [461.111, 463.06, "Pictures from all over the world?”", "J", 164], [463.06, 464.11, "“The blue one?”", "E", 165], [464.11, 464.965, "“Yes.”", "J", 166], [464.965, 467.361, "“With the gold compass on the front?”", "E", 167], [467.361, 468.413, "“That's it.”", "J", 168], [468.413, 470.407, "Echo knew the book very well.", "N", 169], [470.407, 473.107, "There was a photograph toward the middle of it showing a man standing", "N", 170], [473.107, 477.237, "beside an enormous tortoise. For several years, he'd been trying to persuade", "N", 170], [477.237, 480.711, "his parents that the garden was perfectly adequate for such an animal.", "N", 170], [480.711, 482.83, "“There was a photograph of these mountains,”", "J", 171], [482.83, 484.264, "June continued.", "N", 172], [484.264, 488.639, "“And the lights above them. I used to look at it before I went to bed.”", "J", 173], [488.639, 490.44, "“Did you always want to come?”", "E", 174], [490.44, 491.826, "“Oh, desperately.”", "J", 175], [491.826, 493.556, "She looked across the sound.", "N", 176], [493.556, 497.696, "“Thomas and I were going to come for our twenty-fifth wedding anniversary.", "J", 177], [497.696, 502.251, "Then the roof needed replacing. We thought we'd come the following year.”", "J", 177], [502.251, 503.168, "“Did you?”", "E", 178], [503.168, 507.648, "“No. His father was ill. Then there was something else.”", "J", 179], [507.648, 509.839, "She brushed the crumbs from her dress.", "N", 180], [509.839, 511.899, "“You'd be astonished how many perfectly good", "J", 181], [511.899, 514.18, "reasons there are for staying at home.”", "J", 181], [514.18, 515.53, "Echo waited.", "N", 182], [515.53, 519.396, "“After Thomas died, I found the book in the back of a cupboard.", "J", 183], [519.396, 522.366, "There was still a little piece of paper marking the page.”", "J", 183], [522.366, 523.521, "She smiled.", "N", 184], [523.521, 527.261, "“It was a shopping list. Eggs, washing powder,", "J", 185], [527.261, 531.861, "half a pound of butter. In Thomas's handwriting.”", "J", 185], [532.253, 534.103, "She looked up at the mountains.", "N", 186], [534.103, 538.258, "“I sat on the bedroom floor with that book in my lap for a very long time.”", "J", 187], [538.258, 540.033, "“When did you decide to come?”", "E", 188], [540.033, 542.293, "“That afternoon.”", "J", 189], [543.255, 546.525, "June told him about the little room she'd rented in the village.", "N", 191], [546.525, 550.085, "The woman who owned the house had provided an enormous breakfast every morning", "N", 192], [550.085, 553.465, "and insisted on lending June a pair of boots that had apparently belonged", "N", 192], [553.465, 556.859, "to a particularly large member of an expedition to the North Pole.", "N", 192], [556.859, 560.505, "For six nights, the sky had been completely covered with clouds.", "N", 193], [560.505, 565.566, "“Every evening, I'd put on all my clothes, come down here and sit on this bench.”", "J", 194], [565.566, 566.772, "“In the snow?”", "E", 195], [566.772, 567.708, "“Yes.”", "J", 196], [567.708, 568.933, "“For how long?”", "E", 197], [568.933, 572.333, "“Until I could no longer feel a sufficient number of my toes.”", "J", 198], [572.333, 575.613, "On the seventh evening, she'd decided to stay indoors.", "N", 199], [575.613, 578.193, "She'd had a bath, put on her nightdress and settled down", "N", 200], [578.193, 581.223, "with a book when there'd been a tremendous banging on her door.", "N", 200], [581.223, 583.703, "The woman who owned the house had appeared in the corridor,", "N", 201], [583.703, 586.074, "wearing a dressing gown and a single slipper.", "N", 201], [586.074, 589.774, "“She took me by the hand and marched me straight out into the garden.”", "J", 202], [589.774, 591.028, "June looked up.", "N", 203], [591.028, 593.328, "“And there they were.”", "J", 204], [593.705, 595.915, "Echo followed her gaze.", "N", 205], [595.915, 599.415, "A broad green ribbon was gathering above the mountain opposite them.", "N", 206], [599.415, 601.1, "“Were they like this?”", "E", 207], [601.1, 602.775, "“Very much like this.”", "J", 208], [602.775, 604.777, "“Did you wish Thomas was there?”", "E", 209], [604.777, 606.082, "“Oh, yes.”", "J", 210], [606.082, 608.712, "She tucked the empty packet into the suitcase.", "N", 211], [608.712, 611.434, "“And there was someone else I wished was there, too.”", "J", 212], [611.434, 612.319, "“Me?”", "E", 213], [612.319, 613.573, "June nodded.", "N", 214], [613.573, 616.053, "“You'd have wanted to know how the light worked.", "J", 215], [616.053, 618.213, "You'd have had some ridiculous idea about how we", "J", 215], [618.213, 620.944, "might manage to take a little of it home in a jar.”", "J", 215], [620.944, 623.744, "He'd been considering precisely that possibility.", "N", 216], [623.744, 626.484, "“And you'd have been very interested in the boots.”", "J", 217], [626.484, 627.6, "He smiled.", "N", 218], [627.6, 630.436, "“I was seventy-six years old,” she said.", "J", 219], [630.436, 634.896, "“I'd finally made it to a place I'd wanted to visit since I was a little girl.", "J", 221], [634.896, 637.456, "I was standing in the snow in my nightdress,", "J", 221], [637.456, 640.276, "looking at the most beautiful thing I'd ever seen.”", "J", 221], [640.276, 642.216, "She looked down at her hands.", "N", 222], [642.216, 645.077, "“And I wanted my big brother.”", "J", 223], [646.466, 647.776, "“Did you tell him?”", "E", 225], [647.776, 649.271, "June shook her head.", "N", 226], [649.271, 650.958, "“How did he know, then?”", "E", 227], [650.958, 651.993, "“Know what?”", "J", 228], [651.993, 653.417, "“That you'd been here.”", "E", 229], [653.417, 658.497, "He indicated the mountains. The little houses. The bench beneath them.", "N", 230], [658.497, 660.218, "“He drew all this.”", "E", 231], [660.218, 661.878, "June looked around.", "N", 232], [661.878, 663.818, "For the first time since they'd arrived,", "N", 233], [663.818, 666.594, "she seemed to be seeing the place with some surprise.", "N", 233], [666.594, 667.715, "“I don't know.”", "J", 234], [667.715, 669.966, "“Did you send anyone a photograph?”", "E", 235], [669.966, 674.236, "“Oh, goodness, yes. I sent photographs to practically everybody.”", "J", 236], [674.236, 675.832, "“Could someone have shown him?”", "E", 237], [675.832, 676.862, "“Possibly.”", "J", 238], [676.862, 680.222, "A little snow had settled in the bottom of the sailing boat.", "N", 239], [680.222, 681.702, "Echo blew it away.", "N", 240], [681.702, 683.934, "“Did he know you wanted to come here?”", "E", 241], [683.934, 685.594, "June was quiet.", "N", 242], [685.594, 687.349, "Then she laughed softly.", "N", 243], [687.349, 688.24, "“What?”", "E", 244], [688.24, 689.466, "“I'd forgotten.”", "J", 245], [689.466, 691.186, "She looked up at the sky.", "N", 246], [691.186, 694.066, "“When I was about nine, I came downstairs one evening", "J", 247], [694.066, 696.372, "and found you'd taken the blue book apart.”", "J", 247], [696.372, 697.227, "“Did I?”", "E", 248], [697.227, 701.012, "“You'd removed the photograph of the northern lights with a razor blade.”", "J", 249], [701.012, 702.344, "Echo winced.", "N", 250], [702.344, 703.979, "“What did Dad say?”", "E", 251], [703.979, 706.725, "“We managed to get it back in before he noticed.”", "J", 252], [706.725, 708.3, "“What did I want it for?”", "E", 253], [708.3, 710.02, "“You'd been trying to work out how to put", "J", 254], [710.02, 712.44, "the northern lights on my bedroom ceiling.”", "J", 254], [712.44, 713.89, "He turned toward her.", "N", 255], [713.89, 715.201, "“Did I manage it?”", "E", 256], [715.201, 716.57, "June smiled.", "N", 257], [716.57, 718.516, "“Oh, yes.”", "J", 258], [719.918, 724.848, "He'd used a torch, a bicycle wheel and several pieces of colored glass.", "N", 260], [724.848, 727.108, "The wheel had been attached to the back of a chair,", "N", 261], [727.108, 730.44, "the glass secured between the spokes with little lengths of wire.", "N", 261], [730.44, 732.94, "Echo had positioned the torch on a pile of books", "N", 262], [732.94, 736.06, "and spent the better part of an evening adjusting the angle.", "N", 262], [736.06, 739.351, "“Then you made me lie down on the bed and close my eyes.”", "J", 263], [739.351, 740.132, "“And?”", "E", 264], [740.132, 744.032, "“When I opened them, the whole ceiling was green.”", "J", 265], [744.304, 747.458, "June held her hand above her head and turned it slowly.", "N", 266], [747.458, 752.028, "“You sat on the floor, turning that bicycle wheel with one finger.", "J", 267], [752.028, 756.583, "Every so often, there'd be a little bit of blue, or a little bit of yellow.”", "J", 267], [756.583, 759.029, "“Was it anything like the real thing?”", "E", 268], [759.029, 760.15, "“Very little.”", "J", 269], [760.15, 761.441, "Echo laughed.", "N", 270], [761.441, 764.461, "“One of the pieces of glass kept falling out.", "J", 271], [764.461, 768.456, "And you had to stop every few minutes because the torch was getting hot.”", "J", 271], [768.456, 770.081, "“How long did I stay?”", "E", 272], [770.081, 771.591, "“Until I fell asleep.”", "J", 273], [771.591, 776.322, "He watched the green light break apart into hundreds of fine, luminous threads.", "N", 274], [776.322, 778.566, "“Did you really think it was beautiful?”", "E", 275], [778.566, 779.966, "June turned to him.", "N", 276], [779.966, 782.93, "“I've seen the northern lights twice in my life, Echo.”", "J", 277], [782.93, 784.715, "She put her glove back on.", "N", 278], [784.715, 789.895, "“Once when I was nine. And once when I was seventy-six.”", "J", 279], [792.139, 795.079, "After a while, Echo noticed that the toes of his right", "N", 281], [795.079, 798.139, "foot had become somewhat difficult to account for.", "N", 281], [798.139, 800.164, "He stamped them against the snow.", "N", 282], [800.164, 801.308, "“Shall we go?”", "E", 283], [801.308, 803.319, "June looked toward the trees.", "N", 284], [803.319, 804.319, "“In a minute.”", "J", 285], [804.319, 806.839, "He'd heard her say that several times now.", "N", 286], [806.839, 811.341, "She was sitting very upright, both hands resting on the handle of the suitcase.", "N", 287], [811.341, 812.657, "“Are you tired?”", "E", 288], [812.657, 813.466, "“A little.”", "J", 289], [813.466, 815.162, "“Do your knees hurt?”", "E", 290], [815.162, 816.285, "“Constantly.”", "J", 291], [816.285, 817.399, "He waited.", "N", 292], [817.399, 818.84, "“Are you frightened?”", "E", 293], [818.84, 820.16, "June looked at him.", "N", 294], [820.16, 821.107, "“Yes.”", "J", 295], [821.107, 822.203, "“Of him?”", "E", 296], [822.203, 823.414, "“No, darling.”", "J", 297], [823.414, 824.749, "“Of what he'll say?”", "E", 298], [824.749, 826.221, "“Among other things.”", "J", 299], [826.221, 829.455, "Echo thought about the old man whose spectacles he'd tried on.", "N", 300], [829.455, 831.491, "“Perhaps he's frightened, too.”", "E", 301], [831.491, 833.017, "“I expect he is.”", "J", 302], [833.017, 835.028, "“You could tell him about the mouse.”", "E", 303], [835.028, 835.99, "“I could.”", "J", 304], [835.99, 837.345, "“Or the boots.”", "E", 305], [837.345, 838.23, "“Yes.”", "J", 306], [838.23, 840.434, "“Or you could ask him about the whale.”", "E", 307], [840.434, 842.184, "June smiled.", "N", 308], [842.184, 844.705, "Then, to his considerable surprise, she said,", "N", 309], [844.705, 846.101, "“What if he's lovely?”", "J", 310], [846.101, 847.446, "Echo frowned.", "N", 311], [847.446, 848.351, "“What?”", "E", 312], [848.351, 851.221, "“What if I get there and he's absolutely lovely?”", "J", 313], [851.221, 852.777, "“Isn't that what you want?”", "E", 314], [852.777, 854.094, "“Of course it is.”", "J", 315], [854.094, 856.214, "“Then I don't understand.”", "E", 316], [856.214, 857.848, "June took a long breath.", "N", 317], [857.848, 862.578, "“Suppose he opens the door. Suppose he's pleased to see me.", "J", 318], [862.578, 866.338, "Suppose he puts the kettle on, and within five minutes we're sitting", "J", 318], [866.338, 870.218, "in his kitchen, talking about some perfectly ordinary thing.”", "J", 318], [870.218, 872.16, "She looked down at the suitcase.", "N", 319], [872.16, 874.52, "“Suppose it's easy.”", "J", 320], [874.821, 876.121, "Echo waited.", "N", 321], [876.121, 877.312, "She looked at him.", "N", 322], [877.312, 881.432, "“What on earth am I going to do about the nineteen years?”", "J", 323], [883.804, 886.524, "A little gust of wind came down from the mountain.", "N", 325], [886.524, 888.684, "Snow lifted from the branches of the pine trees", "N", 326], [888.684, 891.784, "and moved across the path in a soft white cloud.", "N", 326], [891.784, 895.044, "Echo tucked his hands farther into the pockets of the raincoat.", "N", 327], [895.044, 896.698, "He found the little stone.", "N", 328], [896.698, 900.395, "“There were years when I was quite certain I never wanted to see him again,”", "J", 329], [900.395, 901.531, "June said.", "N", 330], [901.531, 903.221, "“I could have managed those.”", "J", 331], [903.221, 905.735, "She gave a small, unhappy laugh.", "N", 332], [905.735, 908.639, "“But there was a very long time afterward when I did.”", "J", 333], [908.639, 911.799, "She told him about a Sunday afternoon when she'd found an old photograph", "N", 334], [911.799, 915.361, "of the two of them standing beside the sea, eating ice creams.", "N", 334], [915.361, 918.521, "Echo had a terrible sunburn. June was wearing a very", "N", 335], [918.521, 921.541, "large pair of sunglasses that belonged to their mother.", "N", 335], [921.541, 923.921, "She'd taken the photograph to the telephone.", "N", 336], [923.921, 926.561, "“I was going to ask you where we'd been.", "J", 337], [926.561, 929.396, "There was a building in the background I couldn't place.”", "J", 337], [929.396, 931.055, "“Did you know his number?”", "E", 338], [931.055, 932.27, "“By heart.”", "J", 339], [932.27, 933.766, "“Did you dial it?”", "E", 340], [933.766, 934.826, "“Most of it.”", "J", 341], [934.826, 936.2, "She smiled a little.", "N", 342], [936.2, 938.44, "“I got as far as the last number.”", "J", 343], [938.44, 939.937, "“What happened?”", "E", 344], [939.937, 942.236, "“I began to wonder who would answer.”", "J", 345], [942.236, 944.047, "“Who else would answer?”", "E", 346], [944.047, 946.357, "“Someone who might ask who was calling.”", "J", 347], [946.357, 947.767, "She looked down at him.", "N", 348], [947.767, 951.747, "“And I couldn't bear the thought of having to say, ‘I'm his sister,’", "J", 349], [951.747, 956.367, "and then wait while somebody went to ask whether he wanted to speak to me.”", "J", 349], [956.757, 959.258, "Echo turned the stone over in his pocket.", "N", 350], [959.258, 961.837, "“So I put the photograph back in the drawer.”", "J", 351], [961.837, 963.362, "“Do you still have it?”", "E", 352], [963.362, 964.497, "“Yes.”", "J", 353], [964.497, 966.712, "“Did you ever remember where you were?”", "E", 354], [966.712, 967.599, "“No.”", "J", 355], [967.599, 969.439, "Somewhere, in a drawer, there was still a", "N", 356], [969.439, 972.459, "perfectly good question waiting for him.", "N", 356], [973.481, 974.788, "“When Thomas was ill,”", "J", 358], [974.788, 975.649, "June said,", "N", 359], [975.649, 977.968, "“there were things I wanted to ask you.”", "J", 360], [977.968, 979.763, "“What sort of things?”", "E", 361], [979.763, 982.613, "“Whether I ought to insist on another doctor.", "J", 362], [982.613, 986.183, "Whether you thought I was making too much of something, or too little.”", "J", 362], [986.183, 987.913, "She took off her spectacles.", "N", 363], [987.913, 990.473, "“And afterward, when I came home from the funeral,", "J", 364], [990.473, 995.364, "there was a great deal of food in the house. People had been very kind.”", "J", 364], [995.364, 998.559, "She began to clean the lenses with the edge of her cardigan.", "N", 365], [998.559, 1001.881, "“Someone had made an enormous dish of cauliflower cheese.”", "J", 366], [1001.881, 1003.186, "Echo waited.", "N", 367], [1003.186, 1006.876, "“I stood in the kitchen trying to find somewhere to put it.", "J", 368], [1006.876, 1010.016, "The refrigerator was absolutely full.", "J", 368], [1010.016, 1012.48, "There wasn't an inch of room in the freezer.”", "J", 368], [1012.48, 1013.841, "She stopped cleaning.", "N", 369], [1013.841, 1017.142, "“And I remember thinking that if you'd been there, you'd have eaten it.”", "J", 370], [1017.142, 1018.762, "Echo smiled.", "N", 371], [1018.762, 1020.236, "June did, too.", "N", 372], [1020.236, 1023.777, "“You were extraordinarily fond of cauliflower cheese.”", "J", 373], [1023.777, 1024.992, "“I still am.”", "E", 374], [1024.992, 1025.982, "“Yes.”", "J", 375], [1025.982, 1027.994, "She put her spectacles back on.", "N", 376], [1027.994, 1032.864, "“I hadn't cried at the funeral. I'd managed very well through the whole day.”", "J", 377], [1032.864, 1034.358, "Her mouth trembled.", "N", 378], [1034.358, 1039.078, "“And there I was, standing in the kitchen with this enormous dish in my hands,", "J", 379], [1039.078, 1042.878, "crying because my brother wasn't there to eat it.”", "J", 379], [1043.442, 1045.522, "Echo put his hand over hers.", "N", 380], [1045.522, 1047.541, "“Did he know Thomas had died?”", "E", 381], [1047.541, 1048.626, "“Yes.”", "J", 382], [1048.626, 1050.263, "“Did he send you anything?”", "E", 383], [1050.263, 1051.399, "“Flowers.”", "J", 384], [1051.399, 1052.705, "“What sort?”", "E", 385], [1052.705, 1055.89, "“White roses. They were beautiful.”", "J", 386], [1055.89, 1057.394, "“Was there a card?”", "E", 387], [1057.394, 1058.668, "June nodded.", "N", 388], [1058.668, 1060.038, "“What did it say?”", "E", 389], [1060.038, 1062.268, "She looked out toward the little village.", "N", 390], [1062.268, 1064.808, "“‘With deepest sympathy.’”", "J", 391], [1066.812, 1071.012, "Echo imagined the little card standing against a vase in June's kitchen.", "N", 393], [1071.012, 1072.772, "He imagined her coming downstairs on the", "N", 394], [1072.772, 1075.612, "first morning after everyone had gone home.", "N", 394], [1075.612, 1078.426, "He wished, rather fiercely, that he could have been there.", "N", 395], [1078.426, 1080.246, "He'd have eaten the cauliflower cheese.", "N", 396], [1080.246, 1082.282, "He'd have eaten every last bit of it.", "N", 397], [1082.282, 1084.583, "“I'm sorry,” he said.", "E", 398], [1084.583, 1086.373, "June squeezed his hand.", "N", 400], [1086.373, 1087.338, "“I know.”", "J", 401], [1087.338, 1088.659, "He looked up at her.", "N", 402], [1088.659, 1090.417, "“Did I ever have anybody?”", "E", 403], [1090.417, 1091.779, "“What do you mean?”", "J", 404], [1091.779, 1093.464, "“Someone like Thomas.”", "E", 405], [1093.464, 1095.304, "For a moment, June looked as though she'd", "N", 406], [1095.304, 1097.564, "been expecting quite a different question.", "N", 406], [1097.564, 1098.925, "Then she smiled.", "N", 407], [1098.925, 1100.0, "“Yes.”", "J", 408], [1100.0, 1101.447, "“What was her name?”", "E", 409], [1101.447, 1102.288, "“Eleanor.”", "J", 410], [1102.288, 1104.258, "Echo repeated it to himself.", "N", 411], [1104.258, 1105.149, "Eleanor.", "E", 412], [1105.149, 1106.534, "“Was she nice?”", "E", 413], [1106.534, 1107.899, "“She was wonderful.”", "J", 414], [1107.899, 1109.23, "“Did you like her?”", "E", 415], [1109.23, 1110.435, "“Very much.”", "J", 416], [1110.435, 1112.01, "“What did she look like?”", "E", 417], [1112.01, 1117.08, "“She had dark hair. A little gap between her two front teeth.", "J", 418], [1117.08, 1119.876, "And she wore the most extraordinary earrings.”", "J", 418], [1119.876, 1121.772, "“What sort of earrings?”", "E", 419], [1121.772, 1125.634, "“Once she came to Christmas dinner wearing a pair of small working clocks.”", "J", 420], [1125.634, 1127.188, "Echo was delighted.", "N", 421], [1127.188, 1129.125, "“Did they tell the right time?”", "E", 422], [1129.125, 1130.349, "“One of them did.”", "J", 423], [1130.349, 1133.289, "He thought about this woman with her two little clocks.", "N", 424], [1133.289, 1135.243, "He found that he liked her already.", "N", 425], [1135.243, 1136.583, "“Where is she now?”", "E", 426], [1136.583, 1138.143, "June looked at him.", "N", 427], [1138.143, 1140.823, "He knew before she said anything.", "N", 428], [1141.581, 1143.184, "“Oh,” he said.", "E", 429], [1143.184, 1145.195, "She put an arm around his shoulders.", "N", 431], [1145.195, 1146.786, "“I'm sorry, sweetheart.”", "J", 432], [1146.786, 1148.886, "He looked down at his boots.", "N", 433], [1148.886, 1150.306, "It was a peculiar feeling,", "N", 434], [1150.306, 1154.466, "being sorry to have lost someone he'd met less than a minute ago.", "N", 434], [1154.755, 1156.16, "“How long ago?”", "E", 435], [1156.16, 1157.43, "“Four years.”", "J", 436], [1157.43, 1158.67, "He nodded.", "N", 437], [1158.67, 1160.26, "Then he thought of something.", "N", 438], [1160.26, 1161.371, "“Did you go?”", "E", 439], [1161.371, 1163.485, "June's arm became very still.", "N", 440], [1163.485, 1165.866, "“To the funeral?” he asked.", "E", 441], [1165.866, 1167.16, "She shook her head.", "N", 443], [1167.16, 1168.896, "“Did you send flowers?”", "E", 444], [1168.896, 1170.032, "“Yes.”", "J", 445], [1170.032, 1171.996, "“What did you write on the card?”", "E", 446], [1171.996, 1174.246, "June closed her eyes briefly.", "N", 447], [1174.246, 1177.086, "And Echo wished he hadn't asked.", "N", 448], [1178.979, 1182.679, "Snow had begun to collect on the shoulders of his mother's raincoat.", "N", 450], [1182.679, 1184.141, "Echo brushed it off.", "N", 451], [1184.141, 1186.751, "“I think you ought to ask him about the photograph.”", "E", 452], [1186.751, 1188.181, "June turned to him.", "N", 453], [1188.181, 1189.977, "“The one with the ice creams?”", "J", 454], [1189.977, 1192.876, "“Yes. He might remember the building.”", "E", 455], [1192.876, 1193.931, "“He might.”", "J", 456], [1193.931, 1197.041, "“And then you could tell him about the cauliflower cheese.”", "E", 457], [1197.041, 1198.435, "She smiled a little.", "N", 458], [1198.435, 1200.865, "“And he might tell you something about Eleanor.”", "E", 459], [1200.865, 1202.741, "The little smile disappeared.", "N", 460], [1202.741, 1205.068, "“Yes,” she said.", "J", 461], [1205.068, 1207.948, "Echo looked at the footprints leading into the trees.", "N", 463], [1207.948, 1208.984, "“June?”", "E", 464], [1208.984, 1210.05, "“Yes?”", "J", 465], [1210.05, 1214.24, "“I don't think you're going to manage to talk about everything in one afternoon.”", "E", 466], [1214.24, 1215.491, "She looked at him.", "N", 467], [1215.491, 1216.847, "“Probably not.”", "J", 468], [1216.847, 1218.608, "“So you'll have to go back.”", "E", 469], [1218.608, 1220.582, "For a moment, she said nothing.", "N", 470], [1220.582, 1222.254, "“Or he could come and see you,”", "E", 471], [1222.254, 1223.63, "Echo continued.", "N", 472], [1223.63, 1225.52, "“You could take turns.”", "E", 473], [1225.52, 1227.33, "She studied his face.", "N", 474], [1227.33, 1230.51, "He wondered whether he'd said something particularly foolish.", "N", 475], [1230.51, 1234.05, "Then June reached across and brushed a little snow from his hat.", "N", 476], [1234.05, 1235.91, "“I'd been giving a great deal of thought to", "J", 477], [1235.91, 1239.441, "what I was going to say when the door opened,” she said.", "J", 477], [1239.441, 1241.151, "She looked toward the trees.", "N", 479], [1241.151, 1245.251, "“I hadn't given very much thought to the following Thursday.”", "J", 480], [1246.59, 1247.61, "They got up.", "N", 482], [1247.61, 1250.97, "June insisted on carrying the suitcase for a little while.", "N", 483], [1250.97, 1253.35, "Echo allowed her to demonstrate that she was perfectly", "N", 484], [1253.35, 1256.29, "capable of doing so as far as the first tree.", "N", 484], [1256.29, 1257.861, "Then he took it back.", "N", 485], [1257.861, 1260.561, "They followed the footprints into the woods.", "N", 486], [1260.561, 1264.691, "The path climbed gently between the pines. Here and there,", "N", 487], [1264.691, 1266.771, "the branches had grown together overhead,", "N", 487], [1266.771, 1269.396, "forming little dark rooms beneath the snow.", "N", 487], [1269.396, 1271.976, "Occasionally, something stirred high above them,", "N", 488], [1271.976, 1275.558, "and a quantity of snow came down with a soft, tremendous whump.", "N", 488], [1275.558, 1279.738, "After the third such incident, Echo became interested in discovering", "N", 489], [1279.738, 1283.138, "whether it was possible to arrange for one of these occurrences to coincide", "N", 489], [1283.138, 1286.818, "with June's passage beneath a particularly promising branch.", "N", 489], [1286.818, 1288.249, "He tried it once.", "N", 490], [1288.249, 1291.989, "It was considerably more successful than he'd anticipated.", "N", 491], [1291.989, 1295.749, "June emerged from beneath the tree with a great deal of snow on her head.", "N", 492], [1295.749, 1297.709, "She stood very still.", "N", 493], [1297.709, 1300.916, "Echo began to have doubts about the wisdom of his decision.", "N", 494], [1300.916, 1301.931, "“June?”", "E", 495], [1301.931, 1303.711, "She took off her spectacles.", "N", 496], [1303.711, 1305.731, "She folded them carefully.", "N", 497], [1305.731, 1307.641, "She put them in her pocket.", "N", 498], [1307.641, 1310.701, "Then she bent down and made a snowball.", "N", 499], [1311.052, 1313.172, "He'd expected her to be rather slow.", "N", 501], [1313.172, 1316.462, "He'd made no allowance whatsoever for her accuracy.", "N", 502], [1316.462, 1320.302, "By the time they'd reached the top of the hill, Echo had snow inside his hat,", "N", 503], [1320.302, 1323.663, "down the back of his neck and in both pockets of the raincoat.", "N", 503], [1323.663, 1325.343, "June had lost a glove.", "N", 504], [1325.343, 1327.663, "They found it hanging from a small pine tree,", "N", 505], [1327.663, 1330.243, "where neither of them could explain its presence.", "N", 505], [1330.243, 1332.913, "They were still laughing when the trees opened.", "N", 506], [1332.913, 1335.273, "Beyond them, the land fell away.", "N", 507], [1335.273, 1339.133, "Far below, on the other side of the mountain, lay a valley.", "N", 508], [1340.264, 1342.644, "The snow ended a little way down the slope.", "N", 510], [1342.644, 1344.884, "Beyond it, the hills were dark and soft,", "N", 511], [1344.884, 1347.346, "rising one behind another into the night.", "N", 511], [1347.346, 1352.146, "A river wound through the valley, catching what little light remained in the sky.", "N", 512], [1352.146, 1356.166, "Here and there, a farmhouse window glowed among the fields.", "N", 512], [1356.166, 1359.658, "At the far end, beneath a gathering of trees, was a little village.", "N", 513], [1359.658, 1361.978, "Most of its windows were dark.", "N", 514], [1361.978, 1366.938, "The faintest suggestion of morning had begun to appear along the distant hills.", "N", 515], [1367.39, 1369.09, "Echo knew this place.", "N", 516], [1369.09, 1370.66, "He couldn't have said how.", "N", 517], [1370.66, 1373.84, "Something about the arrangement of the fields, the bend in the river,", "N", 518], [1373.84, 1377.52, "the way the hills seemed to have settled comfortably around one another,", "N", 518], [1377.52, 1381.14, "made him feel that he'd been looking for it for a very long time.", "N", 518], [1381.14, 1382.981, "June opened the suitcase.", "N", 519], [1382.981, 1384.501, "She took out the folded drawings", "N", 520], [1384.501, 1387.241, "and spread the long strip of paper across the snow.", "N", 520], [1387.241, 1388.401, "The porch.", "N", 521], [1388.401, 1389.281, "The meadow.", "N", 522], [1389.281, 1390.441, "The marsh.", "N", 523], [1390.441, 1391.831, "The ocean.", "N", 524], [1391.831, 1394.391, "The mountains beneath the northern lights.", "N", 525], [1394.391, 1397.771, "And, at the very end, the sleeping valley.", "N", 526], [1398.762, 1401.622, "There was a little house on the outskirts of the village.", "N", 528], [1401.622, 1405.852, "A stone wall ran along the front garden. A crooked apple tree leaned over", "N", 529], [1405.852, 1410.772, "one end of it. A narrow path led from a wooden gate to a blue front door.", "N", 529], [1410.772, 1413.012, "There was a light in the downstairs window.", "N", 530], [1413.012, 1415.028, "June brought the drawing closer.", "N", 531], [1415.028, 1415.798, "“Look.”", "J", 532], [1415.798, 1418.858, "Through the window, Echo could just make out a table.", "N", 533], [1418.858, 1420.538, "A small lamp.", "N", 534], [1420.538, 1421.988, "A chair.", "N", 535], [1421.988, 1424.368, "Someone was sitting in it.", "N", 536], [1424.584, 1429.404, "An old man in a dark blue cardigan, bent over a piece of paper.", "N", 537], [1429.677, 1432.477, "Echo held the drawing very carefully.", "N", 538], [1432.477, 1434.537, "The old man lifted his head.", "N", 539], [1434.537, 1438.917, "He took off his spectacles, rubbed his eyes and looked toward the window.", "N", 540], [1438.917, 1440.517, "Then he got up.", "N", 541], [1440.517, 1442.223, "He moved very slowly.", "N", 542], [1442.223, 1444.883, "Echo watched him cross the room, disappear from view", "N", 543], [1444.883, 1447.733, "and reappear a moment later at the front door.", "N", 543], [1447.733, 1449.413, "The old man opened it.", "N", 544], [1449.413, 1452.153, "He stood there, looking out into the garden.", "N", 545], [1452.153, 1455.713, "For a little while, he seemed to be listening for something.", "N", 546], [1456.075, 1458.995, "Then he closed the door and went back inside.", "N", 547], [1458.995, 1461.755, "June sat down in the snow.", "N", 548], [1462.788, 1464.688, "Echo sat beside her.", "N", 550], [1464.688, 1468.418, "There were a great many things he would have liked to examine more closely.", "N", 551], [1468.418, 1473.698, "The old man's face. His hands. The contents of the room.", "N", 551], [1473.698, 1478.149, "Whether the little remaining hair on his head was white or merely very pale gray.", "N", 551], [1478.149, 1480.509, "But June was holding the drawing now.", "N", 552], [1480.509, 1482.029, "He let her have it.", "N", 553], [1482.029, 1484.819, "She touched the little window with the tip of her finger.", "N", 554], [1484.819, 1490.384, "“Hello, you,” she whispered.", "J", 555], [1491.395, 1494.755, "After a while, Echo reached into the pocket of his trousers.", "N", 558], [1494.755, 1496.295, "His letter was there.", "N", 559], [1496.295, 1498.935, "The edges had become rather soft.", "N", 560], [1498.935, 1502.355, "There was a little crease across the middle that he didn't remember making.", "N", 560], [1502.355, 1503.689, "He unfolded it.", "N", 561], [1503.689, 1505.448, "Dear Echo,", "E", 562], [1505.448, 1508.827, "Your little sister would like to come out and play.", "E", 563], [1508.827, 1512.367, "I'll wait here with her until you're ready.", "E", 564], [1512.756, 1514.136, "He read it twice.", "N", 565], [1514.136, 1515.85, "Then he folded it again.", "N", 566], [1515.85, 1516.81, "“June?”", "E", 567], [1516.81, 1517.94, "She looked up.", "N", 568], [1517.94, 1520.606, "“After we've seen him, what happens to me?”", "E", 569], [1520.606, 1521.807, "She was quiet.", "N", 570], [1521.807, 1523.642, "“I imagine you'll go home.”", "J", 571], [1523.642, 1525.058, "“To the porch?”", "E", 572], [1525.058, 1526.133, "“Yes.”", "J", 573], [1526.133, 1527.457, "“Will you come with me?”", "E", 574], [1527.457, 1528.923, "Her face softened.", "N", 575], [1528.923, 1530.279, "“Oh, sweetheart.”", "J", 576], [1530.279, 1531.279, "He looked down.", "N", 577], [1531.279, 1532.779, "He'd known the answer.", "N", 578], [1532.779, 1535.939, "He'd simply been rather successful at avoiding the question.", "N", 579], [1535.939, 1538.626, "“But you'll see me tomorrow,” she said.", "J", 580], [1538.626, 1539.9, "He shook his head.", "N", 582], [1539.9, 1541.342, "“Yes, you will.”", "J", 583], [1541.342, 1542.307, "“I know.”", "E", 584], [1542.307, 1545.681, "He rubbed a little patch of snow flat with the palm of his glove.", "N", 585], [1545.681, 1548.021, "“I'll see the baby.”", "E", 586], [1548.242, 1549.642, "June looked at him.", "N", 587], [1549.642, 1551.792, "He found it very difficult to go on.", "N", 588], [1551.792, 1554.783, "“I've been looking forward to meeting her,” he said.", "E", 589], [1554.783, 1556.289, "“I really have.”", "E", 591], [1556.289, 1557.423, "She waited.", "N", 592], [1557.423, 1562.103, "“But I don't want to have to wait eighty-three years to see you again.”", "E", 593], [1564.065, 1566.155, "June put the drawings down.", "N", 595], [1566.155, 1569.475, "She took off her gloves and held his face between her hands.", "N", 596], [1569.475, 1570.961, "They were very cold.", "N", 597], [1570.961, 1573.567, "“Oh, my lovely boy.”", "J", 598], [1573.956, 1576.876, "He'd been doing quite well until she said that.", "N", 599], [1576.876, 1580.116, "He leaned into her, and she gathered him up against her cardigan,", "N", 600], [1580.116, 1584.276, "pulling the enormous yellow raincoat around them both as well as she could.", "N", 600], [1584.276, 1586.856, "For a little while, he cried.", "N", 601], [1587.325, 1589.565, "He cried for the woman with the clocks in her ears", "N", 602], [1589.565, 1592.945, "and the man who'd written the shopping list. For his mother,", "N", 602], [1592.945, 1596.459, "who was at that very moment in a hospital somewhere, having a baby.", "N", 602], [1596.459, 1598.559, "And for the extraordinary old woman who had arrived", "N", 603], [1598.559, 1600.659, "that afternoon in the middle of a thunderstorm", "N", 603], [1600.659, 1604.719, "and somehow become one of the people he loved most in the world.", "N", 603], [1605.3, 1607.72, "June held him until he was finished.", "N", 604], [1607.72, 1609.46, "Then she found a handkerchief.", "N", 605], [1609.46, 1610.9, "He blew his nose.", "N", 606], [1610.9, 1613.337, "“Will I remember you?” he asked.", "E", 607], [1613.337, 1614.788, "She considered this.", "N", 609], [1614.788, 1615.938, "“I don't know.”", "J", 610], [1615.938, 1617.058, "He looked up.", "N", 611], [1617.058, 1617.942, "“Did he?”", "E", 612], [1617.942, 1620.362, "June looked down at the drawing.", "N", 613], [1620.362, 1622.834, "The old man was sitting at his desk again.", "N", 614], [1622.834, 1624.252, "“I think,” she said,", "J", 615], [1624.252, 1626.652, "“we'll have to ask him.”", "J", 617], [1627.633, 1630.933, "They sat together until the snow began to ease.", "N", 619], [1630.933, 1633.263, "The green light was fading now.", "N", 620], [1633.263, 1637.083, "A few of the lowest stars had disappeared behind the mountains.", "N", 620], [1637.083, 1639.053, "June gathered up the drawings.", "N", 621], [1639.053, 1642.293, "She folded the porch over the meadow, the meadow over the marsh,", "N", 622], [1642.293, 1645.793, "and continued until only the last square remained.", "N", 622], [1645.793, 1647.695, "Echo picked up the suitcase.", "N", 623], [1647.695, 1649.556, "“Ready?” he asked.", "E", 624], [1649.556, 1651.686, "June looked at the little blue door.", "N", 626], [1651.686, 1652.572, "“No.”", "J", 627], [1652.572, 1653.832, "He waited.", "N", 628], [1653.832, 1655.212, "She took his hand.", "N", 629], [1655.212, 1657.172, "“Come on, then.”", "J", 630], [1658.134, 1662.064, "Just before they stepped into the last drawing, Echo looked back.", "N", 632], [1662.064, 1666.204, "From where he stood, he could see almost the entire length of the sound.", "N", 633], [1666.204, 1667.824, "The little village.", "N", 634], [1667.824, 1669.175, "The wooden landing.", "N", 635], [1669.175, 1673.035, "The bench where they'd eaten the last of the ginger biscuits.", "N", 636], [1673.397, 1676.587, "Far out in the dark water, something broke the surface.", "N", 637], [1676.587, 1679.927, "A great silver breath rose into the air.", "N", 638], [1680.694, 1682.028, "Echo smiled.", "N", 639], [1682.028, 1686.168, "Then, a little distance away, another rose beside it.", "N", 640], [1687.107, 1691.747, "He stood watching until the two clouds drifted together and disappeared.", "N", 641], [1692.886, 1700.917, "Then he took his sister's hand, and together they went down into the valley.", "N", 642]], "at": {"0": 1.064, "1": 3.119, "2": 7.035, "3": 12.364, "4": 14.794, "5": 19.615, "6": 28.795, "7": 30.505, "8": 31.989, "9": 34.469, "10": 42.379, "11": 44.93, "12": 49.791, "13": 52.092, "14": 53.324, "15": 54.739, "16": 56.229, "17": 58.311, "18": 59.833, "19": 62.313, "20": 65.213, "22": 69.952, "23": 74.021, "24": 85.955, "25": 89.115, "26": 97.265, "27": 100.365, "28": 102.125, "29": 112.747, "30": 116.349, "31": 118.394, "32": 119.394, "33": 122.916, "34": 124.792, "35": 126.758, "36": 128.558, "37": 130.239, "38": 134.391, "39": 136.071, "40": 140.311, "41": 143.111, "42": 145.403, "43": 146.388, "44": 147.405, "46": 151.587, "47": 156.587, "48": 164.317, "49": 166.004, "50": 170.274, "51": 171.988, "52": 172.725, "53": 174.134, "54": 176.574, "55": 185.304, "56": 187.164, "57": 189.444, "58": 192.974, "59": 194.731, "60": 195.643, "61": 196.448, "62": 198.285, "63": 199.169, "64": 200.759, "65": 203.202, "66": 205.156, "67": 206.471, "68": 207.481, "69": 210.101, "70": 214.711, "71": 215.985, "72": 225.535, "73": 227.935, "74": 230.355, "75": 232.865, "76": 235.465, "77": 236.925, "78": 238.613, "79": 239.923, "80": 242.763, "81": 247.343, "83": 250.325, "84": 254.286, "85": 265.506, "86": 267.546, "87": 270.08, "88": 272.141, "89": 273.197, "90": 274.073, "91": 275.808, "92": 288.75, "93": 291.47, "94": 294.15, "95": 296.12, "96": 299.62, "97": 303.986, "98": 305.39, "99": 307.03, "100": 309.31, "101": 311.75, "102": 313.991, "103": 315.319, "104": 316.649, "105": 317.969, "106": 328.159, "107": 331.799, "108": 335.699, "109": 337.329, "110": 340.709, "112": 345.371, "113": 347.361, "114": 349.121, "115": 351.021, "116": 356.221, "117": 357.783, "118": 358.923, "119": 361.899, "120": 362.954, "121": 364.8, "122": 365.916, "123": 369.657, "124": 370.568, "125": 372.312, "126": 374.168, "127": 376.402, "128": 379.242, "129": 384.079, "130": 386.443, "131": 387.683, "132": 389.568, "133": 392.099, "134": 393.611, "135": 394.516, "136": 398.816, "137": 399.776, "138": 406.065, "139": 409.365, "140": 413.657, "141": 415.002, "142": 416.402, "143": 418.522, "144": 422.462, "145": 423.842, "147": 427.261, "148": 429.427, "149": 431.107, "150": 432.661, "151": 434.342, "152": 435.153, "153": 438.159, "154": 439.729, "155": 440.901, "156": 441.708, "157": 443.073, "158": 445.004, "159": 445.865, "160": 447.382, "161": 452.632, "162": 453.757, "163": 455.178, "164": 457.471, "165": 463.06, "166": 464.11, "167": 464.965, "168": 467.361, "169": 468.413, "170": 470.407, "171": 480.711, "172": 482.83, "173": 484.264, "174": 488.639, "175": 490.44, "176": 491.826, "177": 493.556, "178": 502.251, "179": 503.168, "180": 507.648, "181": 509.839, "182": 514.18, "183": 515.53, "184": 522.366, "185": 523.521, "186": 532.253, "187": 534.103, "188": 538.258, "189": 540.033, "191": 543.255, "192": 546.525, "193": 556.859, "194": 560.505, "195": 565.566, "196": 566.772, "197": 567.708, "198": 568.933, "199": 572.333, "200": 575.613, "201": 581.223, "202": 586.074, "203": 589.774, "204": 591.028, "205": 593.705, "206": 595.915, "207": 599.415, "208": 601.1, "209": 602.775, "210": 604.777, "211": 606.082, "212": 608.712, "213": 611.434, "214": 612.319, "215": 613.573, "216": 620.944, "217": 623.744, "218": 626.484, "219": 627.6, "220": 629.502, "221": 630.436, "222": 640.276, "223": 642.216, "225": 646.466, "226": 647.776, "227": 649.271, "228": 650.958, "229": 651.993, "230": 653.417, "231": 658.497, "232": 660.218, "233": 661.878, "234": 666.594, "235": 667.715, "236": 669.966, "237": 674.236, "238": 675.832, "239": 676.862, "240": 680.222, "241": 681.702, "242": 683.934, "243": 685.594, "244": 687.349, "245": 688.24, "246": 689.466, "247": 691.186, "248": 696.372, "249": 697.227, "250": 701.012, "251": 702.344, "252": 703.979, "253": 706.725, "254": 708.3, "255": 712.44, "256": 713.89, "257": 715.201, "258": 716.57, "260": 719.918, "261": 724.848, "262": 730.44, "263": 736.06, "264": 739.351, "265": 740.132, "266": 744.304, "267": 747.458, "268": 756.583, "269": 759.029, "270": 760.15, "271": 761.441, "272": 768.456, "273": 770.081, "274": 771.591, "275": 776.322, "276": 778.566, "277": 779.966, "278": 782.93, "279": 784.715, "281": 792.139, "282": 798.139, "283": 800.164, "284": 801.308, "285": 803.319, "286": 804.319, "287": 806.839, "288": 811.341, "289": 812.657, "290": 813.466, "291": 815.162, "292": 816.285, "293": 817.399, "294": 818.84, "295": 820.16, "296": 821.107, "297": 822.203, "298": 823.414, "299": 824.749, "300": 826.221, "301": 829.455, "302": 831.491, "303": 833.017, "304": 835.028, "305": 835.99, "306": 837.345, "307": 838.23, "308": 840.434, "309": 842.184, "310": 844.705, "311": 846.101, "312": 847.446, "313": 848.351, "314": 851.221, "315": 852.777, "316": 854.094, "317": 856.214, "318": 857.848, "319": 870.218, "320": 872.16, "321": 874.821, "322": 876.121, "323": 877.312, "325": 883.804, "326": 886.524, "327": 891.784, "328": 895.044, "329": 896.698, "330": 900.395, "331": 901.531, "332": 903.221, "333": 905.735, "334": 908.639, "335": 915.361, "336": 921.541, "337": 923.921, "338": 929.396, "339": 931.055, "340": 932.27, "341": 933.766, "342": 934.826, "343": 936.2, "344": 938.44, "345": 939.937, "346": 942.236, "347": 944.047, "348": 946.357, "349": 947.767, "350": 956.757, "351": 959.258, "352": 961.837, "353": 963.362, "354": 964.497, "355": 966.712, "356": 967.599, "358": 973.481, "359": 974.788, "360": 975.649, "361": 977.968, "362": 979.763, "363": 986.183, "364": 987.913, "365": 995.364, "366": 998.559, "367": 1001.881, "368": 1003.186, "369": 1012.48, "370": 1013.841, "371": 1017.142, "372": 1018.762, "373": 1020.236, "374": 1023.777, "375": 1024.992, "376": 1025.982, "377": 1027.994, "378": 1032.864, "379": 1034.358, "380": 1043.442, "381": 1045.522, "382": 1047.541, "383": 1048.626, "384": 1050.263, "385": 1051.399, "386": 1052.705, "387": 1055.89, "388": 1057.394, "389": 1058.668, "390": 1060.038, "391": 1062.268, "393": 1066.812, "394": 1071.012, "395": 1075.612, "396": 1078.426, "397": 1080.246, "398": 1082.282, "399": 1083.283, "400": 1084.583, "401": 1086.373, "402": 1087.338, "403": 1088.659, "404": 1090.417, "405": 1091.779, "406": 1093.464, "407": 1097.564, "408": 1098.925, "409": 1100.0, "410": 1101.447, "411": 1102.288, "412": 1104.258, "413": 1105.149, "414": 1106.534, "415": 1107.899, "416": 1109.23, "417": 1110.435, "418": 1112.01, "419": 1119.876, "420": 1121.772, "421": 1125.634, "422": 1127.188, "423": 1129.125, "424": 1130.349, "425": 1133.289, "426": 1135.243, "427": 1136.583, "428": 1138.143, "429": 1141.581, "430": 1142.084, "431": 1143.184, "432": 1145.195, "433": 1146.786, "434": 1148.886, "435": 1154.755, "436": 1156.16, "437": 1157.43, "438": 1158.67, "439": 1160.26, "440": 1161.371, "441": 1163.485, "442": 1164.606, "443": 1165.866, "444": 1167.16, "445": 1168.896, "446": 1170.032, "447": 1171.996, "448": 1174.246, "450": 1178.979, "451": 1182.679, "452": 1184.141, "453": 1186.751, "454": 1188.181, "455": 1189.977, "456": 1192.876, "457": 1193.931, "458": 1197.041, "459": 1198.435, "460": 1200.865, "461": 1202.741, "462": 1203.628, "463": 1205.068, "464": 1207.948, "465": 1208.984, "466": 1210.05, "467": 1214.24, "468": 1215.491, "469": 1216.847, "470": 1218.608, "471": 1220.582, "472": 1222.254, "473": 1223.63, "474": 1225.52, "475": 1227.33, "476": 1230.51, "477": 1234.05, "478": 1238.171, "479": 1239.441, "480": 1241.151, "482": 1246.59, "483": 1247.61, "484": 1250.97, "485": 1256.29, "486": 1257.861, "487": 1260.561, "488": 1269.396, "489": 1275.558, "490": 1286.818, "491": 1288.249, "492": 1291.989, "493": 1295.749, "494": 1297.709, "495": 1300.916, "496": 1301.931, "497": 1303.711, "498": 1305.731, "499": 1307.641, "501": 1311.052, "502": 1313.172, "503": 1316.462, "504": 1323.663, "505": 1325.343, "506": 1330.243, "507": 1332.913, "508": 1335.273, "510": 1340.264, "511": 1342.644, "512": 1347.346, "513": 1356.166, "514": 1359.658, "515": 1361.978, "516": 1367.39, "517": 1369.09, "518": 1370.66, "519": 1381.14, "520": 1382.981, "521": 1387.241, "522": 1388.401, "523": 1389.281, "524": 1390.441, "525": 1391.831, "526": 1394.391, "528": 1398.762, "529": 1401.622, "530": 1410.772, "531": 1413.012, "532": 1415.028, "533": 1415.798, "534": 1418.858, "535": 1420.538, "536": 1421.988, "537": 1424.584, "538": 1429.677, "539": 1432.477, "540": 1434.537, "541": 1438.917, "542": 1440.517, "543": 1442.223, "544": 1447.733, "545": 1449.413, "546": 1452.153, "547": 1456.075, "548": 1458.995, "550": 1462.788, "551": 1464.688, "552": 1478.149, "553": 1480.509, "554": 1482.029, "555": 1484.819, "556": 1488.484, "558": 1491.395, "559": 1494.755, "560": 1496.295, "561": 1502.355, "562": 1503.689, "563": 1505.448, "564": 1508.827, "565": 1512.756, "566": 1514.136, "567": 1515.85, "568": 1516.81, "569": 1517.94, "570": 1520.606, "571": 1521.807, "572": 1523.642, "573": 1525.058, "574": 1526.133, "575": 1527.457, "576": 1528.923, "577": 1530.279, "578": 1531.279, "579": 1532.779, "580": 1535.939, "581": 1537.406, "582": 1538.626, "583": 1539.9, "584": 1541.342, "585": 1542.307, "586": 1545.681, "587": 1548.242, "588": 1549.642, "589": 1551.792, "590": 1553.813, "591": 1554.783, "592": 1556.289, "593": 1557.423, "595": 1564.065, "596": 1566.155, "597": 1569.475, "598": 1570.961, "599": 1573.956, "600": 1576.876, "601": 1584.276, "602": 1587.325, "603": 1596.459, "604": 1605.3, "605": 1607.72, "606": 1609.46, "607": 1610.9, "608": 1612.177, "609": 1613.337, "610": 1614.788, "611": 1615.938, "612": 1617.058, "613": 1617.942, "614": 1620.362, "615": 1622.834, "616": 1623.591, "617": 1624.252, "619": 1627.633, "620": 1630.933, "621": 1637.083, "622": 1639.053, "623": 1645.793, "624": 1647.695, "625": 1648.316, "626": 1649.556, "627": 1651.686, "628": 1652.572, "629": 1653.832, "630": 1655.212, "632": 1658.134, "633": 1662.064, "634": 1666.204, "635": 1667.824, "636": 1669.175, "637": 1673.397, "638": 1676.587, "639": 1680.694, "640": 1682.028, "641": 1687.107, "642": 1692.886}, "sections": [1.05, 69.93766666666667, 151.573, 250.31, 345.35725, 427.24716666666666, 543.2405833333333, 646.4515, 719.9041666666667, 792.0935833333333, 883.7899166666666, 973.4665, 1066.77675, 1178.9438333333333, 1246.57625, 1311.0384166666668, 1340.2501666666667, 1398.7479166666667, 1462.7630833333333, 1491.35925, 1564.0509166666666, 1627.61925, 1658.1203333333333], "duration": 1703.2715};
+const $=id=>document.getElementById(id),reader=$('reader'),app=document.body;
+let ctx,sound,enabled=true,captioned=true,started=false,hideTimer,prevCue=-1,lastAudio=0;
+const {cues,at,duration}=story;
+const playSymbol=$('begin').querySelector('svg').outerHTML;
+const pauseSymbol='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h3v16H6zm9 0h3v16h-3z"/></svg>';
+function clock(n){return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')}
+function wake(){
+ clearTimeout(hideTimer);app.classList.remove('rest');
+ if(!reader.paused)hideTimer=setTimeout(()=>{if(!$('seek').matches(':active'))app.classList.add('rest')},3250)
+}
+function weather(){
+ let q=reader.currentTime;
+ $('dusk').style.opacity=smooth((q-(at[510]??duration))/32)*.42+smooth((q-(at[619]??duration))/26)*.38;
+}
+function ambient(){
+ if(enabled&&!ctx)try{
+  ctx=new (window.AudioContext||window.webkitAudioContext)();sound=winterSound(ctx)
+ }catch(e){enabled=false;$('winter').setAttribute('aria-pressed','false')}
+ if(enabled&&ctx&&ctx.state!=='running')ctx.resume().catch(()=>{});
+ sound?.fade(enabled&&!reader.paused);weather()
+}
+const signals=[[5,2.6,'breath'],[488,5.0,'snow'],[491,.1,'snow'],[638,.4,'breath'],[640,1.8,'second']].map(([i,d,k])=>[at[i]+d,k]);
+function paintStory(){
+ let now=reader.currentTime;
+ $('seek').value=now;$('seek').style.setProperty('--p',100*now/duration+'%');
+ $('stamp').textContent=clock(now)+' / '+clock(duration);
+ let lo=0,hi=cues.length;while(lo<hi){let m=(lo+hi)>>1;if(cues[m][0]<=now+.045)lo=m+1;else hi=m}
+ let i=lo-1;
+ if(i<0||now>=cues[i][1])i=-1;
+ if(i!==prevCue){
+  prevCue=i;
+  let span=document.createElement('span');
+  const id=i<0?-1:cues[i][4];
+  if(id>=562&&id<=564){
+   $('words').replaceChildren(...cues.filter(c=>c[4]>=562&&c[4]<=564).map(([,,line,,j])=>{
+    let part=document.createElement('span');part.className='ink line';part.textContent=line;
+    part.style.visibility=j<=id?'visible':'hidden';if(j<id)part.style.animation='none';return part
+   }))
+  }else{
+   if([129,132,412].includes(id))span.className='ink';
+   span.textContent=i<0?'':cues[i][2];$('words').replaceChildren(span)
+  }
+
+ }
+ if(started)weather();
+ if(enabled&&sound&&!reader.paused&&!reader.seeking&&now-lastAudio<.65)
+  signals.forEach(([p,k])=>{if(lastAudio<p&&now>=p)sound.signal(k)});
+ lastAudio=now
+}
+function sync(){
+ const paused=reader.paused;$('play').innerHTML=paused?playSymbol:pauseSymbol;
+ $('play').setAttribute('aria-label',paused?'Play':'Pause');wake();paintStory()
+}
+async function togglePlay(){
+ if(!reader.paused){reader.pause();return}
+ try{
+  if(window.chapterAudioReadyState !== true){
+   $('message').textContent = window.chapterAudioReadyState === false
+    ? 'The winter audio could not be prepared. Check that both audio part files are present.'
+    : 'The winter audio is still loading. Please try Play again in a moment.';
+   return;
+  }
+  if(reader.ended)reader.currentTime=0;
+  const playing=reader.play();ambient();await playing;
+  started=true;app.classList.add('started');$('cover').inert=true;$('dock').hidden=false;$('words').hidden=!captioned;
+  $('message').textContent='';sync()
+ }catch(e){if(e.name!=='AbortError')$('message').textContent='The chapter could not start. Please check that both audio part files are present.'}
+}
+function seek(n){reader.currentTime=lastAudio=Math.max(0,Math.min(duration,n));paintStory();wake()}
+$('cover').onclick=togglePlay;C.onclick=togglePlay;$('play').onclick=togglePlay;
+$('rewind').onclick=()=>seek(reader.currentTime-10);
+$('seek').max=duration;$('seek').oninput=e=>seek(Number(e.target.value));
+$('cc').onclick=()=>{captioned=!captioned;$('cc').setAttribute('aria-pressed',String(captioned));$('words').hidden=!captioned;wake()};
+$('voice').onclick=()=>{
+ reader.muted=!reader.muted;
+ $('voice').setAttribute('aria-pressed',String(!reader.muted));
+ if(reader.muted&&!captioned)$('cc').click();
+ wake()
+};
+$('winter').onclick=()=>{enabled=!enabled;$('winter').setAttribute('aria-pressed',String(enabled));ambient();wake()};
+$('rate').onclick=()=>{let speeds=[1,1.1,1.25,1.5,.85];reader.playbackRate=speeds[(speeds.indexOf(reader.playbackRate)+1)%speeds.length];$('rate').textContent=reader.playbackRate+'×';wake()};
+reader.onpause=()=>{sound?.fade(false);sync()};
+reader.onplay=sync;reader.onseeked=paintStory;
+reader.onended=()=>{
+ $('dusk').style.opacity=0;
+ started=false;app.classList.remove('started','rest');$('cover').inert=false;
+ $('dock').hidden=true;$('words').hidden=true;$('begin').querySelector('span').textContent='Play again'
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)reader.pause()});
+window.addEventListener('pointermove',wake);window.addEventListener('pointerdown',wake);
+window.addEventListener('focusin',wake);
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();togglePlay()}
+ if(!started)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(reader.currentTime+(e.key==='ArrowLeft'?-10:10))}
+ if(e.key.toLowerCase()==='c')$('cc').click();
+ if(e.key.toLowerCase()==='v')$('voice').click();
+ if(e.key.toLowerCase()==='m')$('winter').click()
+});
+</script>
+<script>
+// Assemble the original MP3 from two adjacent, non-executable binary parts.
+// This preserves every original audio byte while keeping each repository asset small.
+const chapterAudioFiles = ['winter-sound-1.bin', 'winter-sound-2.bin'];
+const chapterAudioExpectedSizes = [13626838, 13626838];
+const chapterAudioExpectedTotal = 27253676;
+let chapterAudioObjectUrl = null;
+window.chapterAudioReadyState = null;
+reader.preload = 'metadata';
+$('begin').querySelector('span').textContent = 'Preparing audio…';
+window.chapterAudioReady = (async () => {
+ try {
+  const buffers = await Promise.all(chapterAudioFiles.map(async (filename, index) => {
+   const response = await fetch(new URL(filename, document.baseURI));
+   if (!response.ok) throw new Error(filename + ' returned HTTP ' + response.status);
+   const buffer = await response.arrayBuffer();
+   if (buffer.byteLength !== chapterAudioExpectedSizes[index]) {
+    throw new Error(filename + ' has an unexpected size (' + buffer.byteLength + ' bytes)');
+   }
+   return buffer;
+  }));
+  const firstBytes = new Uint8Array(buffers[0], 0, 3);
+  if (firstBytes[0] !== 0x49 || firstBytes[1] !== 0x44 || firstBytes[2] !== 0x33) {
+   throw new Error('The first audio part does not contain the expected MP3 header.');
+  }
+  const total = buffers.reduce((sum, buffer) => sum + buffer.byteLength, 0);
+  if (total !== chapterAudioExpectedTotal) throw new Error('The reconstructed audio size is incorrect.');
+
+  const audioBlob = new Blob(buffers, {type: 'audio/mpeg'});
+  if (audioBlob.size !== chapterAudioExpectedTotal) throw new Error('The audio assembly did not complete correctly.');
+  chapterAudioObjectUrl = URL.createObjectURL(audioBlob);
+
+  const metadataReady = new Promise((resolve, reject) => {
+   if (reader.readyState >= 1 && Number.isFinite(reader.duration)) {
+    resolve();
+    return;
+   }
+   const timeout = setTimeout(() => reject(new Error('Timed out while reading the MP3 metadata.')), 90000);
+   reader.addEventListener('loadedmetadata', () => {
+    clearTimeout(timeout);
+    resolve();
+   }, {once: true});
+   reader.addEventListener('error', () => {
+    clearTimeout(timeout);
+    reject(new Error('The browser could not read the reconstructed MP3.'));
+   }, {once: true});
+  });
+  reader.src = chapterAudioObjectUrl;
+  reader.load();
+  await metadataReady;
+  if (!Number.isFinite(reader.duration) || Math.abs(reader.duration - 1703.328) > 1.5) {
+   throw new Error('The audio duration does not match the chapter timeline.');
+  }
+  window.chapterAudioReadyState = true;
+  $('begin').querySelector('span').textContent = 'Play chapter';
+  $('message').textContent = '';
+  return true;
+ } catch (error) {
+  const localFile = location.protocol === 'file:';
+  const guidance = localFile
+   ? ' Chrome blocks pages opened directly from file:// from fetching their neighboring data files. Upload all three files to GitHub Pages, or use a local web server to preview them.'
+   : ' Check that both winter-sound-1.bin and winter-sound-2.bin are beside this HTML file and were uploaded completely.';
+  window.chapterAudioReadyState = false;
+  $('begin').querySelector('span').textContent = 'Audio unavailable';
+  $('message').textContent = 'The winter audio could not be prepared.' + guidance;
+  console.error('Chapter audio assembly failed:', error);
+  return false;
+ }
+})();
+window.addEventListener('pagehide', () => {
+ if (chapterAudioObjectUrl) URL.revokeObjectURL(chapterAudioObjectUrl);
+}, {once: true});
+function elapsed(id){return started&&at[id]!==undefined?reader.currentTime-at[id]:-9999}
+function auroraLevel(){
+ return (1+.22*smooth(elapsed(202)/8)*(1-smooth(elapsed(211)/8))+.28*smooth(elapsed(265)/7)*(1-smooth(elapsed(279)/10)))*(1-.72*smooth(elapsed(619)/28))
+}
+function snowLevel(){return 1-.8*smooth(elapsed(619)/14)}
+function plume(x,y,age,scale,drift,closing=false){
+ if(age<0||age>24)return;
+ const past=elapsed(641),blend=smooth((elapsed(640)-1.9)/max(3,(at[641]??0)-(at[640]??0)+.6));
+ if(closing){x+=drift*scale*blend;drift=0}
+ g.save();g.translate(x,y);g.scale(scale,scale);
+ let lift=1-exp(-age*1.6),fade=smooth(age/.48)*(closing?1-smooth((past-.5)/4.4):smooth((12-age)/8));
+ for(let j=0;j<4;j++){
+  let a=age-j*.37;if(a<=0)continue;
+  g.globalAlpha=.49*smooth(a/.4)*smooth((9-a)/7);
+  let radius=5+a*7;
+  g.lineWidth=1;g.strokeStyle='#bbdfec';g.beginPath();g.ellipse(0,0,radius,radius*.095,0,0,T);g.stroke()
+ }
+ g.globalAlpha=1;
+ if(age<4){
+  let u=smooth(age/.68)*(1-smooth((age-.68)/3));
+  g.beginPath();g.fillStyle='#09162b';g.moveTo(-26,0);g.quadraticCurveTo(-4,-13*u,30,0);g.fill()
+ }
+ for(let n=0;n<42;n++){
+  let p=.21+.79*n/42,theta=2.39996*n,spread=lift*(6+p*9)+min(age,9)*1.72;
+  let sx=(cos(theta)*spread+drift*age)*p,sy=-p*(lift*51+min(age,9)*2.3)+sin(theta*3.5)*spread*.48;
+  let w=(6+p*13+age*1.2)*lift;
+  if(w>.03)glow(sx,sy,w,w*1.25,'#dceffe',.23*fade*(1-p*.52))
+ }
+ g.restore()
+}
+function whales(){
+ const z=min(1,W/950);
+ plume(W*.54,636,elapsed(5)-2.6,z,3);
+ plume(W*.496,594,elapsed(638)-.4,z*.82,42,true);
+ plume(W*.496+69*z,594,elapsed(640)-1.8,z*.78,-42,true)
+}
+function draw(ms){
+ requestAnimationFrame(draw);if(document.hidden||ms-last<39)return;
+ t+=min(.11,(ms-last)/1000);last=ms;
+ if(started&&!reader.paused){paintStory();if(enabled&&sound&&ctx.state==="running")sound.tick(t)}
+ g=air.getContext('2d');g.setTransform(D,0,0,D,0,0);rect(0,0,W+3,sea+2,'#07132b');show(sky);aurora(t);
+ for(let [x,y,r,p] of stars){g.globalAlpha=(.45+.38*sin(t*1.49+p))*smooth((421-y)/204);dot(x,y,r*.75,'#fff9eb')}
+ g.globalAlpha=1;
+ let age=(t+26)%42-34;
+ if(age>0&&age<1.26){
+ let w=min(224,W*.28),x=W*.75-w*age,y=62+109*age;
+ let v=g.createLinearGradient(x,y,x+w*.41,y-45);v.addColorStop(0,'#fff9ed');v.addColorStop(1,'#c7dfff00');
+ g.globalAlpha=sin(age*PI/1.26);line(x,y,x+w*.41,y-45,v,1.28);glow(x,y,6,6,'#fffefd');g.globalAlpha=1
+ }
+ show(peaks);
+ for(let i=0;i<9;i++){
+ let x=(.5+.39*sin(i*13.67)+.048*sin(t*.055+i))*W;
+ glow(x,494+sin(i*5)*29,W*.18,9+6*cos(i),'#b6d9fa',.115)
+ }
+ g=pen;g.drawImage(air,0,0,W,sea+1.7);
+ current(t);whales();
+ for(let i=0;i<21;i++){
+ let u=(t*.15+i/21)%1;glow(chimney[0]+u*54+5*sin(9*u+t)*u,chimney[1]-65*u,5+19*u,8+7*u,'#afd5f3',.14*(1-u))
+ }
+ show(ice);
+ for(let [x,y,r,p] of flakes){
+ let u=((x+t*.009+r*.008*sin(t*.63+p))%1)*W,v=(y+t*(.012+.021*r))%1*H;
+ g.globalAlpha=(.18+.39*r)*snowLevel();dot(u,v,.48+r*1.13,'#d4eaff')
+ }
+ g.globalAlpha=1
+}
+resize();addEventListener('resize',resize);requestAnimationFrame(draw)
+</script></body></html>
