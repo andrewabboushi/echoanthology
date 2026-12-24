@@ -1544,7 +1544,7 @@ void main(){
         float sun=max(0.,.37*sa*smoothstep(.6,1.5,ang)+.93*max(-ca,0.)); float sk=smoothstep(0.,1.6,ang); lc=b*(.34+.22*sk)+b*vec3(2.4,1.55,.72)*sun; lc+=vec3(1.,.66,.28)*smoothstep(3.2,0.,abs(e))*(.10+.5*sk)*glow; la*=mix(smoothstep(0.,.5,seam),1.,open);
         lc+=vec3(1.,.72,.34)*exp(-max(-e,0.)/1.1)*seam*(1.-open)*1.2; }
       vec3 far=outside(q); float ad=1.-into; far=far*(1.+.28*ad)+vec3(.30,.19,.07)*ad*.40; far=far/(1.+max(far-.86,0.)*.75);
-      c=mix(far,lc,la); float a2=mix(1.,la,step(ang,.0005)); 
+      c=ang<.0005?lc:mix(far,lc,la); /* while the door is shut and still coming out of the wall, only the door: never what is behind it */ float a2=mix(1.,la,step(ang,.0005)); 
       c=mix(c,jam,smoothstep(-.7*u,.7*u,bk)); if(ang<.0005){ A=a2*m; col=c*A; } }
     if(ang>=.0005){ A=m; col=c*m; } }
   /* what falls into the room: only light is added here, except at the very end, when the room lets go */
@@ -2128,7 +2128,7 @@ void main(){
       if (dirty) pose(); if (s>=LEN) marks(d); }
 
     function open(){ if (cur || !A.Strip.naturalWidth) return; cur = 10; dress(); bare = loose(); pulled = bare; drag = 0; strand = null; fit(); way = 'mid'; X = V.w/2; Y = V.h/2; P0 = V.p; vx = vy = vp = lum = flood = sway = seen2 = 0; dimmed = DIM; grip = null; s = 0; dir = 1; W.echoBusy = true; $('room').inert = true; stage.classList.add('on'); spot.classList.add('away'); $('out').classList.add('on'); try { history.pushState({echo:10},''); } catch(e){}
-      KEYS.forEach(function(k){ M[k] = M[k] || {}; M[k].w = st.told[k] ? 1 : 0; M[k].c = (k==='bell' ? st.told.bell : st.told[k+'2']) ? 1 : 0; M[k].b = st.told[k+'2'] ? 1 : 0; }); M.june = st.told.june ? 1 : 0; ink(); if (W.echoRoom) W.echoRoom.wake(); Q.paper(); pose(); last3 = performance.now(); raf3 = requestAnimationFrame(tick); }
+      KEYS.forEach(function(k){ M[k] = M[k] || {}; M[k].w = st.told[k] ? 1 : 0; M[k].c = (k==='bell' ? st.told.bell : st.told[k+'2']) ? 1 : 0; M[k].b = st.told[k+'2'] ? 1 : 0; }); M.june = st.told.june && !st.lit ? 1 : 0; /* once it has been held up, June's note has done its work */ ink(); if (W.echoRoom) W.echoRoom.wake(); Q.paper(); pose(); last3 = performance.now(); raf3 = requestAnimationFrame(tick); }
     function gate(){ if (pullB.classList.contains('on')) return; if (st.opened) { pulled = true; swish(); return; } pullB.classList.add('on'); pullB.style.transform = 'translate('+(V.x1-EW/2*V.k1)+'px,'+(V.y1-EH/2*V.k1)+'px)'; pullB.style.width = EW*V.k1+'px'; pullB.style.height = EH*V.k1+'px'; pullB.focus({preventScroll:true}); }
     function swish(){ noise(0,.42,1300,.5,.030,'bandpass',2600); }
     function undo(){ if (pulled || cur!==10) return; pulled = true; calm = performance.now(); st.opened = 1; tale.save(); pullB.classList.remove('on'); swish(); }
@@ -2136,7 +2136,7 @@ void main(){
     pullB.addEventListener('pointermove', function(e){ if (!pd) return; pd.far = Math.hypot(e.clientX-pd.x,e.clientY-pd.y); drag = cl(pd.far/(74*V.k1)); if (drag>=1) { pd = null; undo(); } });
     ['pointerup','pointercancel'].forEach(function(n){ pullB.addEventListener(n, function(){ if (!pd) return; var tap = n==='pointerup' && pd.far<6; pd = null; if (tap) undo(); else drag = 0; }); });
     pullB.addEventListener('click', function(e){ e.stopPropagation(); if (!e.detail) undo(); });
-    function close(){ if (cur!==10 || dir<0) return; fit(); keep(); plan = []; if (s>=LEN) KEYS.forEach(function(k){ M[k].w = st.told[k] ? 1 : 0; M[k].c = (k==='bell'?st.told.bell:st.told[k+'2']) ? 1 : 0; M[k].b = st.told[k+'2'] ? 1 : 0; }); if (s>=LEN) { M.june = st.told.june?1:0; ink(); } bare = loose(); drag = 0; pd = null; dir = -1; hits.classList.remove('on'); hold.classList.remove('on'); grip = null; sway = 0; pullB.classList.remove('on'); $('out').classList.remove('on'); }
+    function close(){ if (cur!==10 || dir<0) return; fit(); keep(); plan = []; if (s>=LEN) KEYS.forEach(function(k){ M[k].w = st.told[k] ? 1 : 0; M[k].c = (k==='bell'?st.told.bell:st.told[k+'2']) ? 1 : 0; M[k].b = st.told[k+'2'] ? 1 : 0; }); if (s>=LEN) { M.june = st.told.june && (!st.lit || M.june>0) ? 1 : 0; ink(); } bare = loose(); drag = 0; pd = null; dir = -1; hits.classList.remove('on'); hold.classList.remove('on'); grip = null; sway = 0; pullB.classList.remove('on'); $('out').classList.remove('on'); }
     function shut(){ dir = 0; s = 0; cancelAnimationFrame(raf3); raf3 = 0; cur = 0; W.echoBusy = false; $('room').inert = false; stage.classList.remove('on'); $('dim').style.opacity = 0; little(); spot.classList.remove('away'); Q.down(); if (document.activeElement===body) spot.focus({preventScroll:true}); setTimeout(after,still?50:150); }
     stage.addEventListener('click', function(e){ if (way==='up') return; /* a stray click neither hurries the light nor cuts it short */ if (cur===10 && e.target===stage && performance.now()-calm>700) { if (way==='aside' && inLight(e)) lift(); else leave(); } });
 
