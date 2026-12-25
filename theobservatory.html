@@ -384,7 +384,7 @@ function dayStep(id,s){ var b=$(id), h=null, f=function(){ tt=null; off+=s*864e5
 /* The Observatory Loop, by Andrew: 19.2 s, two bars each of G, E minor, C and D at 100 bpm (the-clue/loop.py makes it ready to go round). It plays as written; the page only sets how loud.
    A star's note is one of D, E, A and B: the four that sit well with every one of those chords, so any star may be touched at any moment. The brighter the star, the lower the note. */
 var snd=(function(){ var MUSIC=.72, WIND=.085, STAR=.17, ac=null, out, on=false, wind, echo, tune, back, prep=null, src=null;
-  function store(v){ try { sessionStorage.setItem('echo-sound',v?'1':'0'); } catch(e){} }
+  function store(v){ try { sessionStorage.setItem('echo-sound',v?'1':'0'); } catch(e){} if (window.parent!==window) try { window.parent.postMessage({echo:'sound',on:!!v},'*'); } catch(e){} }
   function ready(){ return prep=prep||new Promise(function(ok,no){ var s=atob($('obsLoop').textContent.trim()), n=s.length, u=new Uint8Array(n), O=window.OfflineAudioContext||window.webkitOfflineAudioContext; while (n--) u[n]=s.charCodeAt(n); var p=new O(2,1,48000).decodeAudioData(u.buffer,ok,no); if (p&&p.then) p.then(ok,no); }); }
   function to(p,v,s){ var t=ac.currentTime; p.cancelScheduledValues(t); p.setValueAtTime(p.value,t); p.linearRampToValueAtTime(v,t+s); }
   function start(){ var AC=window.AudioContext||window.webkitAudioContext; try { ac=new AC({sampleRate:48000}); } catch(e){ ac=new AC(); } /* the loop's own rate, so nothing is bent on the way round */ out=ac.createGain(); out.gain.value=0; out.connect(ac.destination); tune=ac.createGain(); tune.gain.value=0; back=ac.createGain(); tune.connect(back); back.connect(out);
